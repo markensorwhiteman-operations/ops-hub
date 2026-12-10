@@ -1,0 +1,136 @@
+[
+ {
+  "id": "pres-site",
+  "cat": "Presentations",
+  "type": "Presentation",
+  "title": "Production site strategy",
+  "summary": "15-slide deck on running a food production site: health and safety and food safety first, then engineering, productivity, service, cost and people, with the KPIs for each, gemba walks, lean principles, AI in food production and actions that transfer between sites.",
+  "fname": "Production site strategy.pptx",
+  "asset": "/_blob/400d3c4f1d93f193a67b55754ac73fff",
+  "blocks": [
+   [
+    "p",
+    "A 20-minute talk on how to run a production site, with timings and talking points in the speaker notes. Useful for a site leadership interview, a new site director's first presentation to the team, or a strategy refresh."
+   ],
+   [
+    "h",
+    "Slides"
+   ],
+   [
+    "ol",
+    [
+     "Site Director strategy",
+     "Strategy on one page",
+     "Health and safety comes first",
+     "Food safety compliance",
+     "Non-negotiables first, then four focus areas",
+     "Engineering: how reliably the lines run",
+     "Productivity: how well the lines run",
+     "Customers, supply chain and stock",
+     "Cost and efficiency",
+     "Engaged, capable, accountable teams",
+     "Planning, reporting and escalation",
+     "Gemba walks: go and see",
+     "Japanese principles behind the approach",
+     "AI (Artificial Intelligence) in food production",
+     "Actions that transfer between sites"
+    ]
+   ],
+   [
+    "note",
+    "Download the PowerPoint to see the full slides and speaker notes. Text in [square brackets] marks where to add your own figures, names and examples."
+   ]
+  ]
+ },
+ {
+  "id": "pres-hoo",
+  "cat": "Presentations",
+  "type": "Presentation",
+  "title": "Head of Operations: first 90 days and operating plan",
+  "summary": "15-slide deck for a new head of operations in a food import or distribution business: starting assumptions, operating principles, the first 90 days, operating rhythm and KPIs, systems, cash and credit control, growth by channel, and risks.",
+  "fname": "Head of Operations first 90 days and operating plan.pptx",
+  "asset": "/_blob/57c7636bcf7b60b5a5202bef64f15db6",
+  "blocks": [
+   [
+    "p",
+    "Built around four questions a leadership team or interview panel usually asks: people and leadership, operational control, cash and credit, and commercial growth. Speaker notes on every slide."
+   ],
+   [
+    "h",
+    "Slides"
+   ],
+   [
+    "ol",
+    [
+     "Food Import business",
+     "Starting assumptions",
+     "Operating principles",
+     "Diagnosing people versus structure",
+     "The first 90 days",
+     "How I would approach control",
+     "EOS/rocks and 90 day operating rhythm",
+     "Systems and AI",
+     "Keeping visibility across functions",
+     "Cash and credit: week-one visibility",
+     "Cash and credit: one shared plan",
+     "Growth opportunities by channel",
+     "Working with Sales and using the P&L",
+     "Making 20% profitable and sustainable",
+     "Risks and what I need from the CEO"
+    ]
+   ],
+   [
+    "note",
+    "Download the PowerPoint to see the full slides and speaker notes. Text in [square brackets] marks where to add your own figures, names and examples."
+   ]
+  ]
+ },
+ {
+  "id": "pres-organic",
+  "cat": "Presentations",
+  "type": "Presentation",
+  "title": "Growing a UK organic offer: sourcing and sales plan",
+  "summary": "20-slide deck for a fresh produce business: the UK organic supply gap, a 12-week plan, choosing and running grower visits, a grower scorecard, range mapping, a live NPD pipeline, and the sales rep upsell process for existing customers.",
+  "fname": "Growing a UK organic offer.pptx",
+  "asset": "/_blob/d495710c3f5210e18b4fc9414c42e990",
+  "blocks": [
+   [
+    "p",
+    "A plan to grow UK-sourced organic lines, from grower visits through to new listings with existing customers. Market figures are sourced on the slides; replace the bracketed baseline figures and grower names with your own."
+   ],
+   [
+    "h",
+    "Slides"
+   ],
+   [
+    "ol",
+    [
+     "Building a stronger UK organic offer",
+     "The plan in brief",
+     "UK organic demand is outrunning UK supply",
+     "Organic demand is real and growing",
+     "What holds UK organic growers back",
+     "Where our UK organic offer stands today",
+     "A 12-week plan on a page",
+     "Choosing which growers to visit first",
+     "Running each grower visit",
+     "The organic grower scorecard",
+     "Understanding product ranges",
+     "Where organic is already winning",
+     "The live NPD pipeline: five gates",
+     "The NPD pipeline document",
+     "How the pipeline stays live",
+     "The sales rep upsell process",
+     "Four upsell plays for existing customers",
+     "In the customer conversation",
+     "How we will know it is working",
+     "Decisions and next steps"
+    ]
+   ],
+   [
+    "note",
+    "Download the PowerPoint to see the full slides and speaker notes. Text in [square brackets] marks where to add your own figures, names and examples."
+   ]
+  ]
+ }
+]
