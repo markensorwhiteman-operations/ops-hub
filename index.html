@@ -4,17 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Ops Hub</title>
-<meta name="claude:search" content="A free toolkit for operations, commercial and sales teams in warehousing, transport, cold chain, wholesale and 3PL: 220+ editable Word templates (risk assessments, toolbox talks, policies, commercial, procurement, sales, marketing and brand) and presentations; compliance checks and training records; 20 calculators from labour planning to pricing, cost to serve and pipeline forecasts; guides, a directory of AI tools, official UK sources, suppliers, KPIs, health check and site-wide search.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffc72c'/%3E%3Cpath d='M9.5 7v18M22.5 7v18M9.5 12.5h13M9.5 20h13' stroke='%230c1e3c' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3Crect x='12.5' y='14.6' width='7' height='3.6' rx='.6' fill='%230c1e3c'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0c1e3c">
+<meta name="claude:search" content="A free toolkit for operations, commercial and sales teams in warehousing, transport, cold chain, wholesale and 3PL: 220+ Word templates that fill in your company and site (risk assessments, toolbox talks, policies, commercial, sales, marketing), presentations, compliance checks and training records, 20 calculators with charts from labour planning to cost to serve and pipeline forecasts, one-page reports to share, guides, AI tools, official UK sources, suppliers, KPIs, health check and search.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
 /* VOICE work: a professional reference and toolkit for operations managers
    IDEA a well-run operations manual and control room: index, documents, measures
    PICTURE each working view is its own picture: document library, live calculators, the layout map
-   COLOUR white ground, slate ink, one corporate blue, RAG only for status
+   COLOUR white ground, navy ink and bands, safety-yellow highlights, one link blue, RAG only for status
    TYPE Inter throughout, weights for hierarchy
    LAYOUT top bar with sections; views fill up to 1240px; panels stack below 760px */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1220);--panel:light-dark(#f5f7fa,#101a2c);--card:light-dark(#ffffff,#0f1828);--ink:light-dark(#0f172a,#e6ebf3);--mute:light-dark(#4b5565,#9ba7ba);--line:light-dark(#dde3ec,#233049);--acc:light-dark(#1d4ed8,#80a6ff);--accbg:light-dark(#ebf1ff,#16264a);--res:light-dark(#0f2f6b,#14284f);--red:light-dark(#c4281c,#ff7a6e);--amb:light-dark(#a86a00,#f0b43c);--grn:light-dark(#127a45,#4ccc8a)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1220);--panel:light-dark(#f5f7fa,#101a2c);--card:light-dark(#ffffff,#0f1828);--ink:light-dark(#0f172a,#e6ebf3);--mute:light-dark(#4b5565,#9ba7ba);--line:light-dark(#dde3ec,#233049);--acc:light-dark(#1d4ed8,#80a6ff);--accbg:light-dark(#ebf1ff,#16264a);--res:light-dark(#0c1e3c,#12284d);--navy:light-dark(#0c1e3c,#10233f);--hi:#ffc72c;--hid:#e0ab00;--sel:light-dark(#0c1e3c,#ffc72c);--selink:light-dark(#ffffff,#0c1e3c);--red:light-dark(#c4281c,#ff7a6e);--amb:light-dark(#a86a00,#f0b43c);--grn:light-dark(#127a45,#4ccc8a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
@@ -50,7 +52,7 @@ nav.tabs a[aria-current=page]{color:var(--acc);background:var(--accbg)}
 </style>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#overview"><i>OH</i>The Ops Hub</a>
+    <a class="brand" href="#overview" aria-label="The Ops Hub, home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ffc72c"/><path d="M9.5 7v18M22.5 7v18M9.5 12.5h13M9.5 20h13" stroke="#0c1e3c" stroke-width="3" stroke-linecap="round" fill="none"/><rect x="12.5" y="14.6" width="7" height="3.6" rx=".6" fill="#0c1e3c"/></svg><span>The Ops <em>Hub</em></span></a>
     <nav class="tabs" id="tabs" aria-label="Sections">
       <a href="#overview">Overview</a><a href="#documents">Documents</a><a href="#guides">Guides</a><a href="#links">Links</a><a href="#suppliers">Suppliers</a><a href="#recruitment">Recruitment</a><a href="#tools">Tools</a><a href="#compliance">Compliance</a><a href="#map">Warehouse map</a><a href="#kpis">KPIs</a><a href="#healthcheck">Health check</a>
     </nav>
@@ -65,13 +67,9 @@ nav.tabs a[aria-current=page]{color:var(--acc);background:var(--accbg)}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:8px 13px;min-height:40px;font-size:15px}
-.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
-:root[data-theme=dark] .chip[aria-pressed=true]{color:#0b1220}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .chip[aria-pressed=true]{color:#0b1220}}
+.chip[aria-pressed=true]{background:var(--sel);border-color:var(--sel);color:var(--selink)}
 .search{width:min(100%,360px);padding:10px 13px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
-.btn{min-height:44px;padding:9px 16px;border-radius:6px;border:1px solid var(--acc);background:var(--acc);color:#fff;font-weight:600;font-size:15px;white-space:nowrap}
-:root[data-theme=dark] .btn{color:#0b1220}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{color:#0b1220}}
+.btn{min-height:44px;padding:9px 16px;border-radius:6px;border:1px solid var(--hid);background:var(--hi);color:#0c1e3c;font-weight:600;font-size:15px;white-space:nowrap}
 .btn.o{background:var(--card);color:var(--ink);border-color:var(--line)}
 .btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .note{font-size:14px;color:var(--mute)}
@@ -102,36 +100,141 @@ nav.tabs a[aria-current=page]{color:var(--acc);background:var(--accbg)}
 .recent li div{font-size:14px;color:var(--mute)}
 .ovside{display:grid;gap:16px;align-content:start;min-width:0}
 </style>
-<section class="view band" id="v-overview">
-  <div class="wrap ov">
-    <div>
-      <h1>Operations, commercial and sales toolkit for warehouse, transport, cold chain and wholesale teams</h1>
-      <p class="lede">Ready-to-use documents, practical guides, official sources and working tools, in one place and free to use.</p>
-      <div class="figs" id="figs"><div><b>52</b><span>documents</span></div><div><b>125</b><span>official sources</span></div><div><b>20</b><span>calculators</span></div><div><b>1</b><span>layout mapper</span></div></div>
-      <div class="secs">
-        <a class="sec" href="#documents"><b>Documents</b><span>Risk assessments, toolbox talks, policies, SOPs, commercial, sales, marketing and brand templates, and presentations to download and edit.</span></a>
-        <a class="sec" href="#links"><b>Official sources</b><span>HSE, DVSA, GOV.UK, FSA, Acas, CMA, BRCGS and GS1 guidance, with update dates.</span></a>
-        <a class="sec" href="#map"><b>Warehouse map</b><span>Draw your layout and see travel, slotting and flow savings.</span></a>
-        <a class="sec" href="#compliance"><b>Compliance</b><span>Phone checks with photos, actions, incidents with a RIDDOR helper, an inspection calendar and training records.</span></a>
-        <a class="sec" href="#tools"><b>Tools</b><span>Labour planner and operations calculators, commercial tools such as pricing, cost to serve and customer P&amp;L, and sales tools such as pipeline forecast and customer lifetime value.</span></a>
-        <a class="sec" href="#kpis"><b>KPI scorecard</b><span>Targets and actuals with red, amber and green status.</span></a>
-        <a class="sec" href="#healthcheck"><b>Health check</b><span>Score 28 statements across seven areas and get a prioritised action list.</span></a>
-        <a class="sec" href="#suppliers"><b>Suppliers</b><span>A starter directory of UK operations suppliers, PPE, cleaning and food wholesalers, and AI tools by job, plus your own supplier list.</span></a>
-        <a class="sec" href="#recruitment"><b>Recruitment</b><span>Job descriptions, interview packs, hiring channels and employer rules.</span></a>
+<section class="view" id="v-overview">
+  <div class="hero">
+    <div class="wrap hero-g">
+      <div class="hero-t">
+        <p class="kick" id="hello">Free toolkit for UK operations, commercial and sales teams</p>
+        <h1>Operations, commercial and sales toolkit for warehouse, transport, cold chain and wholesale teams</h1>
+        <p class="lede">Ready-to-use documents, practical guides, official sources and working tools, in one place and free to use.</p>
+        <button class="bigs" id="bigs" type="button"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span>Search documents, guides, tools and suppliers</span><kbd>/</kbd></button>
+        <div class="quick" id="quick"><span>Start with</span><a href="#documents" data-qk="tt">Toolbox talk of the week</a><a href="#documents" data-qk="ra">Risk assessments</a><a href="#tools" data-qk="labour">Labour planner</a><a href="#tools" data-qk="cts">Cost to serve</a><a href="#healthcheck">Health check</a><a href="#tools" data-qk="pipeline">Pipeline forecast</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 560 360" font-family="Inter,system-ui,sans-serif">
+<defs>
+<pattern id="hgrid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+<linearGradient id="hwall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3d6e"/><stop offset="1" stop-color="#132b51"/></linearGradient>
+</defs>
+<rect width="560" height="324" fill="url(#hgrid)"/>
+<path d="M14 324V122L90 86V122L166 86V122L242 86V122L318 86V122L372 98V324Z" fill="url(#hwall)"/>
+<path d="M90 87V121M166 87V121M242 87V121M318 87V121" stroke="#8fb2ff" stroke-opacity=".6" stroke-width="3"/>
+<path d="M14 122H372" stroke="#0a1a33" stroke-width="3"/>
+<g stroke="#ffffff" stroke-opacity=".05"><path d="M14 138H372M14 152H372M14 166H372M14 180H372"/></g>
+<rect x="26" y="192" width="234" height="7" rx="2" fill="#0a1a33"/>
+<circle cx="68" cy="184" r="4" fill="#ff6b5b"/><circle cx="142" cy="184" r="4" fill="#4ccc8a"/><circle cx="216" cy="184" r="4" fill="#ffc72c"/>
+<rect x="38" y="204" width="60" height="76" fill="#0e2748"/>
+<g stroke="#24497c" stroke-width="2"><path d="M38 211H98M38 218H98M38 225H98M38 232H98M38 239H98M38 246H98M38 253H98M38 260H98M38 267H98M38 274H98"/></g>
+<rect x="112" y="204" width="60" height="76" fill="#061226"/>
+<g stroke="#2c5288" stroke-width="3"><path d="M118 212V280M141 212V280M164 212V280M118 233H164M118 257H164"/></g>
+<rect x="121" y="217" width="16" height="14" fill="#e0b25a"/><rect x="144" y="220" width="16" height="11" fill="#c9973f"/><rect x="121" y="242" width="16" height="13" fill="#c9973f"/><rect x="144" y="240" width="16" height="15" fill="#e0b25a"/><rect x="121" y="264" width="16" height="16" fill="#e0b25a"/><rect x="144" y="266" width="16" height="14" fill="#d8a84e"/>
+<rect x="112" y="204" width="60" height="7" fill="#0e2748"/>
+<rect x="186" y="204" width="60" height="76" fill="#061226"/>
+<rect x="186" y="204" width="60" height="38" fill="#0e2748"/>
+<g stroke="#24497c" stroke-width="2"><path d="M186 211H246M186 218H246M186 225H246M186 232H246M186 239H246"/></g>
+<rect x="198" y="258" width="34" height="22" fill="#c9973f"/><rect x="196" y="278" width="38" height="3" fill="#a8743a"/>
+<g fill="#050d1c"><rect x="32" y="280" width="6" height="11"/><rect x="98" y="280" width="6" height="11"/><rect x="106" y="280" width="6" height="11"/><rect x="172" y="280" width="6" height="11"/><rect x="180" y="280" width="6" height="11"/><rect x="246" y="280" width="6" height="11"/></g>
+<rect x="14" y="290" width="358" height="34" fill="#102544"/>
+<rect x="0" y="324" width="560" height="36" fill="#08172d"/>
+<path d="M0 324H560" stroke="#1f3d69" stroke-width="2"/>
+<path d="M0 344H560" stroke="#ffc72c" stroke-width="3" stroke-dasharray="22 14" stroke-opacity=".8"/>
+<rect x="236" y="314" width="56" height="9" fill="#a8743a"/><rect x="238" y="290" width="26" height="24" fill="#e0b25a"/><rect x="264" y="292" width="26" height="22" fill="#c9973f"/><rect x="244" y="270" width="40" height="20" fill="#d8a84e"/>
+<path d="M251 290V314M277 292V314M264 270V290" stroke="#b98634" stroke-width="2"/>
+<rect x="300" y="226" width="174" height="74" rx="3" fill="#eef3fa"/>
+<path d="M343 230V296M387 230V296M431 230V296" stroke="#d3dbe8" stroke-width="2"/>
+<rect x="300" y="286" width="174" height="5" fill="#ffc72c"/>
+<rect x="300" y="300" width="176" height="8" fill="#0a1428"/>
+<rect x="440" y="300" width="4" height="16" fill="#3a4e70"/>
+<path d="M474 310V242Q474 232 484 232H520Q532 232 538 246L546 270V310Z" fill="#ffc72c"/>
+<path d="M500 240H522Q528 240 532 250L537 266H500Z" fill="#9cc3ff" fill-opacity=".92"/>
+<path d="M494 246V302" stroke="#e0a800" stroke-width="2"/>
+<rect x="538" y="284" width="7" height="7" rx="1" fill="#fff6d6"/>
+<rect x="470" y="304" width="78" height="8" rx="2" fill="#0a1428"/>
+<g fill="#0a1428"><circle cx="330" cy="313" r="11"/><circle cx="356" cy="313" r="11"/><circle cx="382" cy="313" r="11"/><circle cx="496" cy="313" r="11"/><circle cx="530" cy="313" r="11"/></g>
+<g fill="#8fa3c4"><circle cx="330" cy="313" r="4"/><circle cx="356" cy="313" r="4"/><circle cx="382" cy="313" r="4"/><circle cx="496" cy="313" r="4"/><circle cx="530" cy="313" r="4"/></g>
+<path d="M44 316V282Q44 274 52 274H102V316Z" fill="#ffc72c"/>
+<rect x="44" y="304" width="58" height="12" fill="#e0a800"/>
+<path d="M58 274L62 232H104V274" fill="none" stroke="#ffc72c" stroke-width="4" stroke-linejoin="round"/>
+<rect x="58" y="228" width="50" height="6" rx="2" fill="#ffc72c"/>
+<circle cx="66" cy="223" r="3.5" fill="#ff8a3d"/>
+<rect x="68" y="256" width="17" height="18" rx="3" fill="#0c1e3c"/>
+<path d="M92 266L100 254" stroke="#0c1e3c" stroke-width="3" stroke-linecap="round"/>
+<rect x="104" y="214" width="8" height="102" fill="#3a4e70"/><rect x="112" y="220" width="4" height="96" fill="#2b3d5c"/>
+<rect x="114" y="282" width="6" height="30" fill="#2b3d5c"/>
+<rect x="116" y="308" width="56" height="5" fill="#2b3d5c"/>
+<rect x="120" y="300" width="50" height="8" fill="#a8743a"/>
+<rect x="123" y="276" width="22" height="24" fill="#e0b25a"/><rect x="145" y="280" width="22" height="20" fill="#c9973f"/><rect x="128" y="258" width="32" height="18" fill="#d8a84e"/>
+<path d="M134 276V300M156 280V300M144 258V276" stroke="#b98634" stroke-width="2"/>
+<circle cx="62" cy="313" r="11" fill="#0a1428"/><circle cx="62" cy="313" r="4" fill="#8fa3c4"/>
+<circle cx="98" cy="315" r="9" fill="#0a1428"/><circle cx="98" cy="315" r="3.5" fill="#8fa3c4"/>
+<g transform="translate(388 26)"><g class="fl1">
+<rect x="6" y="8" width="156" height="96" rx="12" fill="#000" fill-opacity=".28"/>
+<rect width="156" height="96" rx="12" fill="#fff"/>
+<text x="14" y="24" font-size="11" font-weight="600" fill="#55627a">OTIF this week</text>
+<text x="14" y="54" font-size="26" font-weight="700" fill="#0c1e3c">98.6%</text>
+<rect x="96" y="38" width="50" height="18" rx="9" fill="#e6f6ee"/><text x="121" y="51" font-size="9" font-weight="700" fill="#127a45" text-anchor="middle">On target</text>
+<g fill="#0c1e3c"><rect x="14" y="74" width="10" height="12" rx="2"/><rect x="30" y="68" width="10" height="18" rx="2"/><rect x="46" y="72" width="10" height="14" rx="2"/><rect x="62" y="66" width="10" height="20" rx="2"/><rect x="78" y="70" width="10" height="16" rx="2"/><rect x="94" y="64" width="10" height="22" rx="2"/><rect x="110" y="67" width="10" height="19" rx="2"/></g>
+<rect x="126" y="60" width="10" height="26" rx="2" fill="#ffc72c"/>
+</g></g>
+<g transform="translate(414 140)"><g class="fl2">
+<rect x="5" y="7" width="134" height="70" rx="10" fill="#000" fill-opacity=".28"/>
+<rect width="134" height="70" rx="10" fill="#fff"/>
+<rect x="12" y="12" width="24" height="24" rx="6" fill="#ffc72c"/>
+<path d="M18 24l4 4 8-8" fill="none" stroke="#0c1e3c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="44" y="22" font-size="10" font-weight="700" fill="#0c1e3c">Risk assessment</text>
+<text x="44" y="34" font-size="9" fill="#55627a">Your site details in</text>
+<rect x="12" y="46" width="100" height="5" rx="2.5" fill="#e3e8f0"/><rect x="12" y="56" width="72" height="5" rx="2.5" fill="#e3e8f0"/>
+</g></g>
+</svg>
       </div>
     </div>
-    <aside class="ovside">
-      <div class="panel recent">
+  </div>
+  <div class="hazard" aria-hidden="true"></div>
+  <div class="band">
+  <div class="wrap ov">
+    <div class="ovmain">
+      <div class="figs" id="figs"><div><b>52</b><span>documents</span></div><div><b>125</b><span>official sources</span></div><div><b>20</b><span>calculators</span></div><div><b>1</b><span>layout mapper</span></div></div>
+      <h2 class="ovh">Everything in the hub</h2>
+      <div class="secs">
+        <a class="sec" href="#documents" data-ic="doc"><b>Documents</b><span>Risk assessments, toolbox talks, policies, SOPs, commercial, sales, marketing and brand templates, and presentations to download and edit.</span></a>
+        <a class="sec" href="#links" data-ic="gov"><b>Official sources</b><span>HSE, DVSA, GOV.UK, FSA, Acas, CMA, BRCGS and GS1 guidance, with update dates.</span></a>
+        <a class="sec" href="#map" data-ic="map"><b>Warehouse map</b><span>Draw your layout and see travel, slotting and flow savings.</span></a>
+        <a class="sec" href="#compliance" data-ic="clip"><b>Compliance</b><span>Phone checks with photos, actions, incidents with a RIDDOR helper, an inspection calendar and training records.</span></a>
+        <a class="sec" href="#tools" data-ic="calc"><b>Tools</b><span>Labour planner and operations calculators, commercial tools such as pricing, cost to serve and customer P&amp;L, and sales tools such as pipeline forecast and customer lifetime value. Each one draws a chart and makes a report.</span></a>
+        <a class="sec" href="#kpis" data-ic="gauge"><b>KPI scorecard</b><span>Targets and actuals with red, amber and green status, and a report to share.</span></a>
+        <a class="sec" href="#healthcheck" data-ic="pulse"><b>Health check</b><span>Score 28 statements across seven areas and get a prioritised action list and report.</span></a>
+        <a class="sec" href="#suppliers" data-ic="truck"><b>Suppliers</b><span>A starter directory of UK operations suppliers, PPE, cleaning and food wholesalers, and AI tools by job, plus your own supplier list.</span></a>
+        <a class="sec" href="#recruitment" data-ic="people"><b>Recruitment</b><span>Job descriptions, interview packs, hiring channels and employer rules.</span></a>
+      </div>
+      <div class="panel recent ovnews">
         <h3>What's new</h3>
         <ol id="ovnew"><li><div>Loading…</div></li></ol>
         <p class="note" style="margin:12px 0 0"><a href="#updates">See what's changed</a> · <a href="#install">Use it on your phone or computer</a></p>
       </div>
+    </div>
+    <aside class="ovside ov1">
+      <div class="panel week"><div class="wkh"><h3>Your week</h3><span class="note" id="wkd"></span></div><ol class="wk" id="week"><li><div>Loading…</div></li></ol></div>
+      <div class="panel me" id="me">
+        <div class="meh" data-ic="pen"><div><h3>Make it yours</h3><p class="note">Fill these in once. Word downloads come back with your company, site and name in the right boxes, and reports carry your header. Kept on this device only.</p></div></div>
+        <p class="mesum" id="mesum" hidden></p>
+        <form class="meg" id="meform">
+          <label class="f">Company<input name="co" autocomplete="organization" placeholder="Your company name"></label>
+          <label class="f">Site<input name="site" placeholder="e.g. Main warehouse"></label>
+          <label class="f">Your name<input name="name" autocomplete="name"></label>
+          <label class="f">Job title<input name="role" autocomplete="organization-title" placeholder="e.g. Site manager"></label>
+          <div class="btns mebtn"><button type="button" class="btn" id="medone">Done</button></div>
+        </form>
+        <p class="note memsg" id="memsg" role="status"></p>
+      </div>
+    </aside>
+    <aside class="ovside ov2">
       <div class="panel recent">
         <h3>Recently updated official guidance</h3>
         <ol id="recent"><li><div>Loading…</div></li></ol>
         <p class="note" style="margin:12px 0 0"><a href="#links">See all sources</a></p>
       </div>
     </aside>
+  </div>
   </div>
 </section>
 
@@ -188,6 +291,7 @@ nav.tabs a[aria-current=page]{color:var(--acc);background:var(--accbg)}
   <div class="sheet">
     <header><div><div class="note" id="mmeta"></div><h3 id="mtitle"></h3></div>
       <div class="btns"><button class="btn" id="mdl">Download Word file</button><button class="btn o" id="mcopy">Copy text</button><button class="btn o" id="mclose" aria-label="Close">Close</button></div></header>
+    <div class="mme" id="mme" hidden></div>
     <div class="doc" id="mbody"></div>
     <div class="note" id="mmsg" role="status" style="padding:0 22px 10px"></div>
   </div>
@@ -497,7 +601,7 @@ td.n,th.n{text-align:right}
     <div class="vh"><div><h2>KPI scorecard</h2><p>Set a target and enter this period's actual. Green meets target, amber is within 5%, red is further out. Edit names and add your own rows; it saves on this device only.</p></div></div>
     <div class="tally" id="tally"></div>
     <div class="scroll"><table class="kt" id="ktable"><thead><tr><th>KPI</th><th>Unit</th><th>Better when</th><th class="n">Target</th><th class="n">Actual</th><th>Status</th><th><span hidden>Remove</span></th></tr></thead><tbody></tbody></table></div>
-    <div class="btns" style="margin-top:14px"><button class="btn" id="kadd">Add a KPI</button><button class="btn o" id="kcopy">Copy as text</button><button class="btn o" id="kcom">Add commercial KPIs</button><button class="btn o" id="ksal">Add sales &amp; marketing KPIs</button><button class="btn o" id="kreset">Reset to examples</button><span id="kmsg" class="note" role="status"></span></div>
+    <div class="btns" style="margin-top:14px"><button class="btn" id="kadd">Add a KPI</button><button class="btn o" id="kcopy">Copy as text</button><button class="btn o" id="krep"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download report</button><button class="btn o" id="kcom">Add commercial KPIs</button><button class="btn o" id="ksal">Add sales &amp; marketing KPIs</button><button class="btn o" id="kreset">Reset to examples</button><span id="kmsg" class="note" role="status"></span></div>
     <p class="note">Example figures shown until you enter your own. Indicative targets are common starting points, not standards.</p>
   </div>
 </section>
@@ -598,10 +702,118 @@ footer p{margin:0;max-width:70ch;color:var(--mute);font-size:14px}
   </div>
 </section>
 <footer class="band"><div class="wrap">
-  <p><b style="color:var(--ink)">The Ops Hub.</b> Free documents, guidance and tools for operations teams. Your figures stay in your own browser.</p>
+  <p class="fbrand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ffc72c"/><path d="M9.5 7v18M22.5 7v18M9.5 12.5h13M9.5 20h13" stroke="#0c1e3c" stroke-width="3" stroke-linecap="round" fill="none"/><rect x="12.5" y="14.6" width="7" height="3.6" rx=".6" fill="#0c1e3c"/></svg><b style="color:#fff">The Ops Hub</b></p>
+  <p>Free documents, guidance and tools for operations teams. Your figures stay in your own browser.</p>
   <p>Documents and guidance are general. Adapt them to your site and check the regulator's current wording before relying on them. Each document shows when it was last reviewed.</p>
   <p><a href="#updates">What's changed</a> · <a href="#install">Use it on your phone or computer</a></p>
 </div></footer>
+
+<style>
+/* ---------- New look: navy and safety yellow ---------- */
+.top{background:#0c1e3c;border-bottom:1px solid #081429;color:#fff}
+.top :focus-visible,.hero :focus-visible,footer :focus-visible{outline-color:var(--hi)}
+.brand{color:#fff;gap:10px;letter-spacing:-.01em}
+.brand svg{flex:none;width:32px;height:32px}
+.brand em{font-style:normal;color:var(--hi)}
+nav.tabs a{color:#c3cee2}
+nav.tabs a:hover{color:#fff;background:rgb(255 255 255 / .08)}
+nav.tabs a[aria-current=page]{color:#fff;background:rgb(255 199 44 / .14);box-shadow:inset 0 -3px 0 var(--hi)}
+.hsb{background:rgb(255 255 255 / .07);border-color:rgb(255 255 255 / .2);color:#dfe7f5}
+.hsb:hover{color:#fff;border-color:var(--hi)}
+.btn:not(.o):hover{background:#ffd451;border-color:#ffd451}
+.btn.o:hover{border-color:var(--ink)}
+.btn .ic{width:18px;height:18px;vertical-align:-4px;margin-right:7px}
+.side button[aria-pressed=true]{box-shadow:inset 3px 0 0 var(--hi)}
+.sc button[aria-pressed=true]{background:var(--sel);border-color:var(--sel);color:var(--selink)}
+.vh h2::before{content:'';display:block;width:38px;height:5px;border-radius:3px;background:var(--hi);margin-bottom:12px}
+.res .big{color:var(--hi)}
+.res .big small{color:#fff}
+.meter i{background:var(--hi)}
+.hazard{height:8px;background:repeating-linear-gradient(-45deg,var(--hi) 0 14px,#0c1e3c 14px 28px)}
+
+/* ---------- Overview hero ---------- */
+.hero{background:var(--navy);color:#fff;padding:clamp(26px,4.4vw,56px) max(4vw,16px) clamp(24px,3.4vw,44px);background-image:radial-gradient(900px 420px at 85% 10%,rgb(143 178 255 / .16),transparent 70%)}
+.hero-g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+@media(max-width:900px){.hero-g{grid-template-columns:minmax(0,1fr)}.hero-art{max-width:540px}}
+@media(max-width:600px){.hero-art{display:none}}
+.hero-art svg{display:block;width:100%;height:auto}
+.kick{margin:0 0 12px;font-weight:600;color:var(--hi);font-size:15.5px;min-height:1.5em}
+.hero h1{font-size:clamp(30px,4.2vw,46px);font-weight:700;color:#fff}
+.hero .lede{color:#c6d3ea;margin:14px 0 22px}
+.bigs{display:flex;align-items:center;gap:12px;width:100%;max-width:640px;min-height:60px;padding:12px 16px;border-radius:10px;border:2px solid var(--hi);background:var(--card);color:var(--mute);font-size:17px;text-align:left;box-shadow:0 14px 34px rgb(0 0 0 / .28)}
+.bigs svg{color:var(--ink);flex:none}
+.bigs span{flex:1}
+.bigs kbd{font:600 13px Inter,system-ui,sans-serif;border:1px solid var(--line);border-radius:5px;padding:2px 8px;color:var(--mute);background:var(--panel)}
+.bigs:hover{border-color:#ffd451}
+@media(max-width:600px){.bigs kbd{display:none}.bigs{font-size:16px}}
+.quick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+.quick>span{font-size:14px;color:#9fb0cc;margin-right:2px}
+.quick a{display:inline-flex;align-items:center;min-height:38px;padding:6px 13px;border-radius:999px;border:1px solid rgb(255 255 255 / .22);background:rgb(255 255 255 / .06);color:#fff;font-size:14.5px;text-decoration:none}
+.quick a:hover{border-color:var(--hi);color:var(--hi)}
+.fl1{animation:fl 6s ease-in-out infinite}.fl2{animation:fl 7s ease-in-out -2.5s infinite}
+@keyframes fl{50%{transform:translateY(-6px)}}
+
+/* ---------- Overview body ---------- */
+.ov{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-areas:"main s1" "main s2";grid-template-rows:auto 1fr;gap:16px 28px}
+.ovmain{grid-area:main}.ov1{grid-area:s1}.ov2{grid-area:s2}
+@media(max-width:860px){.ov{grid-template-columns:minmax(0,1fr);grid-template-areas:"s1" "main" "s2";grid-template-rows:auto}}
+.figs{border-top:0;border-bottom:0;gap:12px;margin-bottom:28px}
+.figs div{padding:14px 16px;border:1px solid var(--line);border-top:4px solid var(--hi);border-radius:10px;background:var(--card)}
+.ovh{font-size:20px;margin:0 0 12px}
+.sec{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;align-items:start;align-content:start;transition:transform .15s,box-shadow .15s,border-color .15s}
+.sec>b,.sec>span:not(.sic){grid-column:2}
+.sec:hover{border-color:var(--ink);transform:translateY(-2px);box-shadow:0 10px 24px rgb(12 30 60 / .12)}
+.sic{grid-row:1/span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:#0c1e3c;color:var(--hi);border:1px solid rgb(255 255 255 / .08)}
+.sic .ic{width:22px;height:22px}
+.wkh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:4px}
+.wk{list-style:none;margin:0;padding:0}
+.wk li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.wk li:last-child{border-bottom:0;padding-bottom:0}
+.wi{display:grid;place-items:center;width:36px;height:36px;border-radius:9px}
+.wi .ic{width:20px;height:20px}
+.wi.y{background:var(--hi);color:#0c1e3c}.wi.r{background:light-dark(#fde8e6,#3a1714);color:var(--red)}.wi.a{background:light-dark(#fff4dc,#33260b);color:var(--amb)}.wi.b{background:var(--accbg);color:var(--acc)}.wi.g{background:light-dark(#e6f6ee,#123326);color:var(--grn)}
+.wk .lk,.wk a{font:inherit;font-weight:600;text-decoration:none;color:var(--ink);background:none;border:0;padding:0;text-align:left;font-size:15.5px;cursor:pointer}
+.wk .lk:hover,.wk a:hover{color:var(--acc);text-decoration:underline}
+.wk small{display:block;font-size:13.5px;color:var(--mute)}
+.me{border-top:4px solid var(--hi)}
+.meh{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:start}
+.meh .sic{grid-row:auto}
+.meh h3{margin:2px 0 4px}.meh p{margin:0}
+.meg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+@media(max-width:420px){.meg{grid-template-columns:minmax(0,1fr)}}
+.meg .f{display:grid;gap:4px;font-weight:600;font-size:14px}
+.meg input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);font-weight:400}
+.memsg{margin:10px 0 0;min-height:1.4em}
+.meg[hidden],.mesum[hidden]{display:none}
+.mebtn{grid-column:1/-1}
+.mesum{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;font-size:15px}
+.mesum .ic{width:20px;height:20px;color:var(--grn);flex:none}.mesum span{flex:1 1 200px}
+.ovnews{margin-top:16px}
+@media(min-width:861px){.rep{max-height:calc(100vh - 96px);overflow:auto;overscroll-behavior:contain}}
+
+/* ---------- Documents ---------- */
+.drow{grid-template-columns:44px minmax(0,1fr) auto}
+@media(max-width:600px){.drow{grid-template-columns:44px minmax(0,1fr)}.drow>.btns{grid-column:2}}
+.dic{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;align-self:start;margin-top:2px}
+.dic .ic{width:22px;height:22px}
+.dic.t1{background:var(--hi);color:#0c1e3c}.dic.t2{background:var(--accbg);color:var(--acc)}.dic.t3{background:light-dark(#e6f6ee,#123326);color:var(--grn)}.dic.t4{background:#0c1e3c;color:var(--hi);border:1px solid rgb(255 255 255 / .08)}
+.mme{display:flex;gap:10px;align-items:flex-start;margin:0 22px 4px;padding:10px 14px;border-radius:8px;background:light-dark(#fff8df,#2a2410);border:1px solid light-dark(#f3dd8c,#4d4215);font-size:14.5px}
+.mme[hidden]{display:none}
+.mme .ic{flex:none;width:20px;height:20px;color:light-dark(#8a6a00,var(--hi));margin-top:1px}
+mark.mef{background:light-dark(#fff1b8,#4a3d0c);color:inherit;padding:0 3px;border-radius:3px}
+
+/* ---------- Charts on dark result panels ---------- */
+.res{--v0:#ffc72c;--v1:#8fb2ff;--v2:#ffffff;--v3:#5fd0b5;--vneg:#ff8a7a;--vtot:#e9eef7;--vtr:rgb(255 255 255 / .1);--vtr2:rgb(255 255 255 / .2);--vt:#fff;--vm:#c6d3ea;--zg:#4ccc8a;--za:#f0b43c;--zr:#ff7a6e;--rpf:rgb(255 199 44 / .28)}
+.res .vz{border-top:1px solid #ffffff33;padding-top:12px}
+.radar{margin:2px 0 4px}
+.calc .btns{margin-top:4px}
+
+/* ---------- Footer ---------- */
+footer{position:relative;border-top:0;background:#0c1e3c;color:#c3cee2}
+footer::before{content:'';position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(-45deg,var(--hi) 0 12px,#0c1e3c 12px 24px)}
+footer p{color:#c3cee2}footer a{color:var(--hi)}
+.fbrand{display:flex;align-items:center;gap:10px}.fbrand svg{width:28px;height:28px;flex:none}
+</style>
 
 <script>
 {
@@ -621,7 +833,7 @@ const drawD=()=>{
   $('#dtypes').innerHTML=types.map(t=>`<button class="chip" data-t="${esc(t)}" aria-pressed="${t===dtype}">${esc(t)}</button>`).join('');
   const q=dq.toLowerCase().trim();
   const list=DOCS.filter(d=>(dcat==='All'||(dcat==='New'?d.new:d.cat===dcat))&&(dtype==='All'||d.type===dtype)&&(!q||(d.title+' '+d.summary+' '+d.cat+' '+d.type).toLowerCase().includes(q)));
-  $('#dlist').innerHTML=list.length?list.map(d=>`<div class="drow"><div><div class="meta"><span class="badge">${esc(d.type)}</span>${d.new?'<span class="badge new">New</span>':''}<span>${esc(d.cat)}</span>${d.rev?`<span>Reviewed ${revTxt(d.rev)}</span>`:''}</div><h3>${esc(d.title)}</h3><p>${esc(d.summary)}</p></div><div class="btns"><button class="btn o" data-open="${esc(d.id)}">View</button><button class="btn" data-dl="${esc(d.id)}">${dfmt(d)}</button></div></div>`).join(''):'<div class="empty">No documents match. Try another word or category.</div>';
+  $('#dlist').innerHTML=list.length?list.map(d=>`<div class="drow">${catIc(d.cat)}<div><div class="meta"><span class="badge">${esc(d.type)}</span>${d.new?'<span class="badge new">New</span>':''}<span>${esc(d.cat)}</span>${d.rev?`<span>Reviewed ${revTxt(d.rev)}</span>`:''}</div><h3>${esc(d.title)}</h3><p>${esc(d.summary)}</p></div><div class="btns"><button class="btn o" data-open="${esc(d.id)}">View</button><button class="btn" data-dl="${esc(d.id)}">${dfmt(d)}</button></div></div>`).join(''):'<div class="empty">No documents match. Try another word or category.</div>';
 };
 $('#dcats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dcat=b.dataset.c;drawD()});
 $('#dtypes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;dtype=b.dataset.t;drawD()});
@@ -632,7 +844,7 @@ const renderDoc=d=>d.blocks.map(b=>{const k=b[0];
   if(k==='p')return`<p>${esc(b[1])}</p>`;
   if(k==='note')return`<p class="nt">${esc(b[1])}</p>`;
   if(k==='ul'||k==='ol')return`<${k}>${b[1].map(i=>`<li>${esc(i)}</li>`).join('')}</${k}>`;
-  if(k==='fields')return`<div class="scroll"><table>${b[1].map(f=>`<tr><td class="lab">${esc(f)}</td><td class="blank"></td></tr>`).join('')}</table></div>`;
+  if(k==='fields')return`<div class="scroll"><table>${b[1].map(f=>{const v=pfVal(f);return`<tr><td class="lab">${esc(f)}</td>${v?`<td><mark class="mef">${esc(v)}</mark></td>`:'<td class="blank"></td>'}</tr>`}).join('')}</table></div>`;
   if(k==='table')return`<div class="scroll"><table><thead><tr>${b[1].map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${b[2].map(r=>`<tr>${r.map(cell).join('')}</tr>`).join('')}</tbody></table></div>`;
   if(k==='matrix')return`<div class="scroll"><table class="mx" style="width:auto"><tr><th>L \\ S</th>${[1,2,3,4,5].map(s=>`<th>${s}</th>`).join('')}</tr>${[5,4,3,2,1].map(l=>`<tr><th>${l}</th>${[1,2,3,4,5].map(s=>`<td class="s-${band(l*s)}">${l*s}</td>`).join('')}</tr>`).join('')}</table></div>`;
   if(k==='ra')return`<div class="scroll"><table><thead><tr><th>No.</th><th>Task</th><th>Hazard</th><th>Persons affected</th><th>L</th><th>S</th><th>Score</th><th>Control measures</th><th>L</th><th>S</th><th>Score</th><th>Further action</th></tr></thead><tbody>${b[1].map((r,i)=>{const s1=r[3]*r[4],s2=r[6]*r[7];return`<tr><td>${i+1}</td><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${r[3]}</td><td>${r[4]}</td><td class="s-${band(s1)}">${s1}</td><td>${esc(r[5])}</td><td>${r[6]}</td><td>${r[7]}</td><td class="s-${band(s2)}">${s2}</td><td>${esc(r[8])}</td></tr>`}).join('')}</tbody></table></div>`;
@@ -648,25 +860,29 @@ const docText=d=>[d.title,d.cat+' - '+d.type,d.summary,''].concat(d.blocks.map(b
 const dfmt=d=>/\.pptx$/i.test(d.fname||'')?'PowerPoint':'Word';
 const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const revTxt=(r,long)=>{const [y,m]=String(r).split('-');const n=MON[+m-1];return n?(long?n:n.slice(0,3))+' '+y:''};
-const openDoc=id=>{cur=DOCS.find(d=>d.id===id);if(!cur)return;$('#mdl').textContent='Download '+dfmt(cur)+' file';$('#mtitle').textContent=cur.title;$('#mmeta').textContent=cur.cat+' · '+cur.type+(cur.rev?' · Reviewed '+revTxt(cur.rev,1):'');$('#mbody').innerHTML=renderDoc(cur);$('#mmsg').textContent='';$('#modal').classList.add('on');$('#mclose').focus()};
+const openDoc=id=>{cur=DOCS.find(d=>d.id===id);if(!cur)return;$('#mdl').textContent='Download '+dfmt(cur)+' file';$('#mtitle').textContent=cur.title;$('#mmeta').textContent=cur.cat+' · '+cur.type+(cur.rev?' · Reviewed '+revTxt(cur.rev,1):'');$('#mbody').innerHTML=meFill(renderDoc(cur));meNote();$('#mmsg').textContent='';$('#modal').classList.add('on');$('#mclose').focus()};
 const closeDoc=()=>{$('#modal').classList.remove('on')};
 let dlns=null;try{window.claude?.use?.('downloads').then(n=>{dlns=n}).catch(()=>{})}catch(e){}
 const download=async(d,msgEl)=>{
   const inClaude=!!window.claude,blob0=/^\/_blob\/[a-f0-9]+$/.test(d.asset||'')?d.asset:null;
-  const src=inClaude?blob0:(d.file||blob0);
+  const src=inClaude?blob0:(d.file||blob0),fname=d.fname||(src||'').split('/').pop()||'document.docx',mine=/\.docx$/i.test(fname)&&meOn();
   try{if(!src)throw 0;
-    if(dlns){msgEl.textContent='Preparing file…';const r=await fetch(src);if(!r.ok)throw 0;const blob=await r.blob();await dlns.save({filename:d.fname||'document.docx',data:blob});msgEl.textContent='Saved.';}
-    else if(!inClaude){const a=document.createElement('a');a.href=src;a.download=d.fname||src.split('/').pop();document.body.appendChild(a);a.click();a.remove();msgEl.textContent='Downloading.'}
+    if(dlns||!inClaude){msgEl.textContent=mine?'Adding your details…':'Preparing file…';
+      let blob=null;try{const r=await fetch(src);if(r.ok)blob=await r.blob()}catch(e){}
+      if(!blob){if(dlns)throw 0;const a=document.createElement('a');a.href=src;a.download=fname;document.body.appendChild(a);a.click();a.remove();msgEl.textContent='Downloading.'}
+      else{let done=false;if(mine){try{blob=await personalise(blob);done=true}catch(e){}}
+        if(dlns){await dlns.save({filename:fname,data:blob});msgEl.textContent=done?'Saved, with your details filled in.':'Saved.'}
+        else{const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=fname;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);msgEl.textContent=done?'Downloading, with your details filled in.':'Downloading.'}}}
     else{const a=document.createElement('a');a.href=src;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();msgEl.textContent='If nothing downloaded, open this page in a browser to save files.'}
   }catch(e){msgEl.textContent=e&&e.code==='declined'?'Download cancelled.':'This view could not save the file. Try opening the page in a browser.'}
-  setTimeout(()=>msgEl.textContent='',5000)};
+  setTimeout(()=>msgEl.textContent='',6000)};
 $('#dlist').addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o)return openDoc(o.dataset.open);const w=e.target.closest('[data-dl]');if(w){const d=DOCS.find(x=>x.id===w.dataset.dl);openDoc(d.id);download(d,$('#mmsg'))}});
 $('#mclose').addEventListener('click',closeDoc);
 $('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeDoc()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDoc()});
 $('#mdl').addEventListener('click',()=>cur&&download(cur,$('#mmsg')));
 $('#mcopy').addEventListener('click',()=>cur&&copy(docText(cur),$('#mmsg')));
-fetch('docs.json').then(r=>r.json()).then(j=>{DOCS=j;$('#figs b').textContent=DOCS.length;drawD();window.__r2&&window.__r2();window.__u&&window.__u()}).catch(()=>{$('#dlist').innerHTML='<div class="empty">Documents could not load. Refresh the page.</div>'});
+fetch('docs.json').then(r=>r.json()).then(j=>{DOCS=j;$('#figs b').textContent=DOCS.length;drawD();window.__r2&&window.__r2();window.__u&&window.__u();window.__w&&window.__w()}).catch(()=>{$('#dlist').innerHTML='<div class="empty">Documents could not load. Refresh the page.</div>'});
 
 /* ---------- Guides ---------- */
 const CATS=['Warehouse','Transport','Cold chain','Health & safety','Lean & CI','People & planning','Commercial','Procurement','Sales','Marketing & brand'];
@@ -739,7 +955,7 @@ $('#lcats').addEventListener('click',e=>{const b=e.target.closest('button');if(!
 $('#lsearch').addEventListener('input',e=>{lq=e.target.value;drawL()});
 $('#lsort').addEventListener('change',e=>{lsort=e.target.value;drawL()});
 fetch('links.json').then(r=>r.json()).then(j=>{LINKS=j.filter(l=>/^https:\/\//.test(l.url));$('#figs div:nth-child(2) b').textContent=LINKS.length;drawL();
-  const rec=[...LINKS].filter(l=>+l.upd>=2024).sort((a,b)=>b.upd.localeCompare(a.upd)).slice(0,8);
+  const rec=[...LINKS].filter(l=>+l.upd>=2024).sort((a,b)=>b.upd.localeCompare(a.upd)).slice(0,6);
   window.__r2&&window.__r2();$('#recent').innerHTML=rec.map(l=>`<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a><div>${esc(l.src)} · ${esc(l.upd)} · ${esc(l.note)}</div></li>`).join('')}).catch(()=>{$('#ltable').innerHTML='<tr><td colspan="4" class="empty">Sources could not load. Refresh the page.</td></tr>'});
 
 /* ---------- Tools ---------- */
@@ -820,7 +1036,7 @@ const drawLP=root=>{const s=LP.set;
  <form class="panel lp-set" id="lp-set">${fld('amH','AM shift paid hours','hrs')}${fld('pmH','PM shift paid hours','hrs')}${fld('util','Utilisation','%')}${fld('abs','Absence and holiday allowance','%')}${fld('indAm','Indirect heads AM','heads')}${fld('indPm','Indirect heads PM','heads')}</form>
  <h3 class="lp-h">Areas and volumes</h3>
  <div class="lp-wrap"><table class="lp-in"><thead><tr><th>Area</th><th>Method</th><th>Rate (UPH) or crew size</th><th>AM volume</th><th>PM volume</th><th>AM heads available</th><th>PM heads available</th><th>Actual UPH (optional)</th><th><span class="vh-only">Remove</span></th></tr></thead><tbody id="lp-rows"></tbody></table></div>
- <div class="btns lp-btns"><button type="button" class="btn o" id="lp-add">Add area</button><button type="button" class="btn o" id="lp-csv">Export CSV</button><button type="button" class="btn o" id="lp-copy">Copy</button><button type="button" class="btn o" id="lp-reset">Reset to example</button><span class="note" id="lp-msg" role="status"></span></div>
+ <div class="btns lp-btns"><button type="button" class="btn o" id="lp-add">Add area</button><button type="button" class="btn" id="lp-rep"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download report</button><button type="button" class="btn o" id="lp-csv">Export CSV</button><button type="button" class="btn o" id="lp-copy">Copy</button><button type="button" class="btn o" id="lp-reset">Reset to example</button><span class="note" id="lp-msg" role="status"></span></div>
  <h3 class="lp-h">Heads needed against available</h3>
  <div class="lp-wrap"><table class="lp-out"><thead><tr><th>Area</th><th>AM hours</th><th>PM hours</th><th>AM heads needed</th><th>PM heads needed</th><th>AM over / short</th><th>PM over / short</th><th>Productivity vs plan</th></tr></thead><tbody id="lp-res"></tbody></table></div>
  <p class="note">Short (red) means fewer people than the plan needs; over (amber) means at least one spare head. Heads are not rounded per area so you can see where to move people between areas.</p></div>`;
@@ -842,6 +1058,7 @@ const drawLP=root=>{const s=LP.set;
  $('#lp-reset',root).addEventListener('click',()=>{LP=JSON.parse(JSON.stringify(LP_DEF));drawLP(root);save('lp',LP)});
  $('#lp-copy',root).addEventListener('click',()=>copy(lpCsv(),$('#lp-msg',root)));
  $('#lp-csv',root).addEventListener('click',async()=>{const el=$('#lp-msg',root);try{if(!dlns)throw{code:'unavailable'};await dlns.save({filename:'labour-plan.csv',data:lpCsv()});el.textContent='Saved.'}catch(e){el.textContent=e&&e.code==='declined'?'Cancelled.':'Saving is not available here; use Copy instead.'}setTimeout(()=>el.textContent='',4000)});
+ $('#lp-rep',root).addEventListener('click',()=>repLabour($('#lp-msg',root)));
 };
 
 let tcur=load('tool','labour');if(!TOOLS[tcur])tcur='labour';
@@ -850,18 +1067,232 @@ const TCOM=new Set(['margin','cts','cpl','rate','landed','pricechg','latepay','w
 const tbtn=([k,t])=>`<button class="chip" data-t="${k}" aria-pressed="${k===tcur}">${esc(t.name)}</button>`,TE=Object.entries(TOOLS);
 const TSAL=new Set(['pipeline','funnel','campaign','clv']);
 $('#ttabs').innerHTML=`<div class="tgrp" role="group" aria-label="Operations tools"><span>Operations</span>${TE.filter(([k])=>!TCOM.has(k)&&!TSAL.has(k)).map(tbtn).join('')}</div><div class="tgrp" role="group" aria-label="Commercial tools"><span>Commercial</span>${TE.filter(([k])=>TCOM.has(k)).map(tbtn).join('')}</div><div class="tgrp" role="group" aria-label="Sales and marketing tools"><span>Sales &amp; marketing</span>${TE.filter(([k])=>TSAL.has(k)).map(tbtn).join('')}</div>`;
+/* ===================== Make it yours, charts and reports ===================== */
+const LOGO='<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#ffc72c"/><path d="M9.5 7v18M22.5 7v18M9.5 12.5h13M9.5 20h13" stroke="#0c1e3c" stroke-width="3" stroke-linecap="round" fill="none"/><rect x="12.5" y="14.6" width="7" height="3.6" rx=".6" fill="#0c1e3c"/></svg>';
+const ic=p=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const IC={
+ doc:ic('<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>'),
+ gov:ic('<path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/>'),
+ map:ic('<rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M8 4v16M16 4v16M3 12h5M16 12h5"/>'),
+ clip:ic('<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 13l2 2 4-4"/>'),
+ calc:ic('<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/>'),
+ gauge:ic('<path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/>'),
+ pulse:ic('<path d="M3 12h4l2-5 4 10 2-5h6"/>'),
+ truck:ic('<path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>'),
+ people:ic('<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3 3 0 0 1 0 6M21 20a6 6 0 0 0-4-5.6"/>'),
+ hat:ic('<path d="M4 16h16M5 16v-2a7 7 0 0 1 14 0v2M10 8V5h4v3M3 19h18"/>'),
+ shield:ic('<path d="M12 3l8 3v6c0 4.5-3.4 7.7-8 9-4.6-1.3-8-4.5-8-9V6z"/><path d="M12 8v5M12 16h.01"/>'),
+ mega:ic('<path d="M3 10v4h4l7 4V6L7 10z"/><path d="M17.5 9a4 4 0 0 1 0 6M7 14l1.5 5h3L10 15"/>'),
+ tag:ic('<path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8" r="1.5"/>'),
+ trend:ic('<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>'),
+ flow:ic('<path d="M4 7h13l-3-3M20 17H7l3 3"/>'),
+ rack:ic('<path d="M4 3v18M20 3v18M4 9h16M4 15h16"/><rect x="7" y="10.5" width="4" height="3"/><rect x="13" y="4.5" width="4" height="3"/>'),
+ cart:ic('<path d="M3 4h2l2.5 11h11L21 7H6.5"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/>'),
+ snow:ic('<path d="M12 2v20M4 7l16 10M20 7L4 17M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/>'),
+ loop:ic('<path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v4h-4"/>'),
+ cal:ic('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
+ flag:ic('<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>'),
+ leaf:ic('<path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l7-7"/>'),
+ screen:ic('<rect x="3" y="4" width="18" height="12" rx="1"/><path d="M12 16v4M8 20h8"/>'),
+ pen:ic('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'),
+ ok:ic('<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>'),
+ spark:ic('<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/>'),
+ law:ic('<path d="M12 4v16M7 20h10M5 8h14M5 8l-2 6a3 3 0 0 0 6 0zM19 8l-2 6a3 3 0 0 0 6 0z"/>'),
+ dl:ic('<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>')
+};
+const CATIC={'Toolbox talks':['hat',1],'Health & safety':['shield',1],'Food safety':['leaf',1],'Policies':['doc',3],'Recruitment':['people',3],'People & planning':['cal',3],'Leadership':['flag',3],'Commercial':['tag',2],'Sales':['trend',2],'Marketing & brand':['mega',2],'Procurement':['cart',2],'Commercial operations':['flow',2],'Transport':['truck',4],'Warehouse':['rack',4],'Cold chain':['snow',4],'Lean & CI':['loop',4],'Presentations':['screen',4]};
+const catIc=c=>{const x=CATIC[c]||['doc',4];return`<span class="dic t${x[1]}" aria-hidden="true">${IC[x[0]]}</span>`};
+for(const a of document.querySelectorAll('[data-ic]'))a.insertAdjacentHTML('afterbegin',`<span class="sic" aria-hidden="true">${IC[a.dataset.ic]||''}</span>`);
+
+/* ---------- profile ---------- */
+let ME=Object.assign({co:'',site:'',name:'',role:''},load('me',{}));
+const meOn=()=>!!(ME.co||ME.site||ME.name);
+const meLine=()=>[ME.co,ME.site].filter(Boolean).join(' · ');
+const meWho=()=>[ME.name,ME.role].filter(Boolean).join(', ');
+const meDate=()=>new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+const hello=()=>{const h=new Date().getHours(),g=h<12?'Good morning':h<18?'Good afternoon':'Good evening',first=(ME.name||'').trim().split(/\s+/)[0];
+ $('#hello').textContent=first||meLine()?`${g}${first?', '+first:''}${meLine()?' · '+meLine():''}`:'Free toolkit for UK operations, commercial and sales teams'};
+const meForm=$('#meform');
+for(const el of meForm.elements)if(el.name)el.value=ME[el.name]||'';
+meForm.addEventListener('submit',e=>e.preventDefault());
+meForm.addEventListener('input',e=>{const k=e.target.name;if(!k)return;ME[k]=e.target.value.trim();save('me',ME);hello();
+ $('#memsg').textContent=meOn()?`Saved. Downloads will show ${meLine()||ME.name}${meWho()&&meLine()?', '+meWho():''}.`:'Cleared. Downloads will be blank templates.'});
+const meShow=edit=>{const m=$('#mesum');if(meOn()&&!edit){meForm.hidden=true;m.hidden=false;m.innerHTML=`${IC.ok}<span>Downloads and reports show <b>${esc(meLine()||ME.name)}</b>${meWho()&&meLine()?', '+esc(meWho()):''}.</span><button type="button" class="btn o" id="meedit">Edit</button>`}else{meForm.hidden=false;m.hidden=true}};
+$('#mesum').addEventListener('click',e=>{if(e.target.closest('#meedit')){meShow(true);meForm.elements.co.focus()}});
+$('#medone').addEventListener('click',()=>{meShow(false);$('#memsg').textContent='';const b=$('#meedit');if(b)b.focus()});
+hello();meShow(false);
+
+/* ---------- personalised Word files: a small zip reader and writer ---------- */
+const xesc=v=>String(v).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const unx=s=>s.replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&amp;/g,'&');
+const CRCT=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+const crc32=b=>{let c=0xFFFFFFFF;for(let i=0;i<b.length;i++)c=CRCT[(c^b[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0};
+const zpipe=async(bytes,stream)=>new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(stream)).arrayBuffer());
+const unzip=buf=>{const u=new Uint8Array(buf),dv=new DataView(buf);let e=u.length-22;while(e>=0&&dv.getUint32(e,true)!==0x06054b50)e--;if(e<0)throw new Error('not a zip');
+ const n=dv.getUint16(e+10,true),out=[];let p=dv.getUint32(e+16,true);
+ for(let i=0;i<n;i++){if(dv.getUint32(p,true)!==0x02014b50)throw new Error('bad zip');
+  const nl=dv.getUint16(p+28,true),xl=dv.getUint16(p+30,true),cl=dv.getUint16(p+32,true),lo=dv.getUint32(p+42,true),cs=dv.getUint32(p+20,true);
+  const ds=lo+30+dv.getUint16(lo+26,true)+dv.getUint16(lo+28,true);
+  out.push({name:new TextDecoder().decode(u.subarray(p+46,p+46+nl)),nb:u.slice(p+46,p+46+nl),meth:dv.getUint16(p+10,true),time:dv.getUint16(p+12,true),date:dv.getUint16(p+14,true),crc:dv.getUint32(p+16,true),cs,us:dv.getUint32(p+24,true),data:u.subarray(ds,ds+cs)});
+  p+=46+nl+xl+cl}
+ return out};
+const zip=ents=>{const parts=[],cd=[];let off=0;
+ for(const f of ents){const h=new DataView(new ArrayBuffer(30));h.setUint32(0,0x04034b50,true);h.setUint16(4,20,true);h.setUint16(6,0,true);h.setUint16(8,f.meth,true);h.setUint16(10,f.time,true);h.setUint16(12,f.date,true);h.setUint32(14,f.crc,true);h.setUint32(18,f.cs,true);h.setUint32(22,f.us,true);h.setUint16(26,f.nb.length,true);h.setUint16(28,0,true);
+  const c=new DataView(new ArrayBuffer(46));c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0,true);c.setUint16(10,f.meth,true);c.setUint16(12,f.time,true);c.setUint16(14,f.date,true);c.setUint32(16,f.crc,true);c.setUint32(20,f.cs,true);c.setUint32(24,f.us,true);c.setUint16(28,f.nb.length,true);c.setUint32(42,off,true);
+  parts.push(new Uint8Array(h.buffer),f.nb,f.data);cd.push(new Uint8Array(c.buffer),f.nb);off+=30+f.nb.length+f.data.length}
+ const cdSize=cd.reduce((a,b)=>a+b.length,0),e=new DataView(new ArrayBuffer(22));e.setUint32(0,0x06054b50,true);e.setUint16(8,ents.length,true);e.setUint16(10,ents.length,true);e.setUint32(12,cdSize,true);e.setUint32(16,off,true);
+ return new Blob([...parts,...cd,new Uint8Array(e.buffer)],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'})};
+const PF={co:['organisation','our company','business','company','company name','company name and registered address','operator name'],site:['site and area','site / area','site','location and site','site / department','site(s)'],both:['business / site'],who:['assessed by (name, job title)','policy owner (name, job title)','assessed by and competence'],name:['delivered by','prepared by','policy owner','led by','owner','assessor name and signature']};
+const pfVal=l=>{l=String(l).toLowerCase().replace(/\s+/g,' ').replace(/:$/,'').trim();
+ return PF.co.includes(l)?ME.co:PF.site.includes(l)?ME.site:PF.both.includes(l)?meLine():PF.who.includes(l)?meWho():PF.name.includes(l)?ME.name:''};
+const cellTxt=c=>unx((c.match(/<w:t(?:\s[^>]*)?>[^<]*<\/w:t>/g)||[]).map(t=>t.replace(/<[^>]+>/g,'')).join(''));
+const pDoc=x=>{
+ if(ME.co)x=x.split('[Company]').join(xesc(ME.co));
+ x=x.split('[Date]').join(xesc(meDate()));
+ x=x.replace(/<w:tr[ >][\s\S]*?<\/w:tr>/g,row=>{const cells=row.match(/<w:tc>[\s\S]*?<\/w:tc>/g);if(!cells||cells.length<2)return row;let ch=false;
+  for(let i=0;i<cells.length-1;i++){const v=pfVal(cellTxt(cells[i]));if(!v)continue;const nx=cells[i+1];if(/<w:t[\s>]/.test(nx))continue;const k=nx.lastIndexOf('</w:r></w:p>');if(k<0)continue;cells[i+1]=nx.slice(0,k)+`<w:t xml:space="preserve">${xesc(v)}</w:t>`+nx.slice(k);ch=true}
+  if(!ch)return row;let j=0;return row.replace(/<w:tc>[\s\S]*?<\/w:tc>/g,()=>cells[j++])});
+ const top=meLine();if(top)x=x.replace('<w:body>',`<w:body><w:p><w:pPr><w:spacing w:after="80"/></w:pPr><w:r><w:rPr><w:b/><w:color w:val="0C1E3C"/><w:sz w:val="20"/></w:rPr><w:t xml:space="preserve">${xesc(top)}</w:t></w:r></w:p>`);
+ return x};
+const pFoot=x=>{const top=meLine();if(ME.co)x=x.split('[Company]').join(xesc(ME.co));return top?x.replace(/<w:t>|<w:t xml:space="preserve">/,`<w:t xml:space="preserve">${xesc(top)}  |  `):x};
+const personalise=async blob=>{const ents=unzip(await blob.arrayBuffer());
+ for(const f of ents){const isDoc=f.name==='word/document.xml';if(!isDoc&&!/^word\/(footer|header)\d*\.xml$/.test(f.name))continue;
+  const raw=f.meth===8?await zpipe(f.data,new DecompressionStream('deflate-raw')):f.meth===0?f.data:null;if(!raw)continue;
+  const x0=new TextDecoder().decode(raw),x1=isDoc?pDoc(x0):pFoot(x0);if(x1===x0)continue;
+  const nb=new TextEncoder().encode(x1);f.crc=crc32(nb);f.us=nb.length;
+  try{f.data=await zpipe(nb,new CompressionStream('deflate-raw'));f.meth=8}catch(e){f.data=nb;f.meth=0}f.cs=f.data.length}
+ return zip(ents)};
+const meFill=h=>ME.co?h.split('[Company]').join(`<mark class="mef">${esc(ME.co)}</mark>`):h;
+const meNote=()=>{const m=$('#mme');if(!m||!cur)return;const w=/\.docx$/i.test(cur.fname||'');m.hidden=!w;if(!w)return;
+ m.innerHTML=meOn()?`${IC.ok}<span>Your download will include <b>${esc(meLine()||ME.name)}</b>${meWho()&&meLine()?' and '+esc(meWho()):''}. <a href="#overview" data-me>Change</a></span>`:`${IC.pen}<span>Add your company and site once and every Word download comes back filled in. <a href="#overview" data-me>Make it yours</a></span>`};
+document.addEventListener('click',e=>{const a=e.target.closest('[data-me]');if(!a)return;e.preventDefault();closeDoc();goV('overview',()=>{const f=$('#me');meShow(true);f.scrollIntoView({block:'center'});meForm.elements.co.focus()})});
+
+/* ---------- charts ---------- */
+const VZCSS=`.vz{margin:0;display:grid;gap:8px}.vz figcaption{font-size:12.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--vm)}.vr{display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr) minmax(4.6em,auto);gap:10px;align-items:center;font-size:14px;line-height:1.25}.vl{color:var(--vm)}.vt{position:relative;height:16px;border-radius:3px;background:var(--vtr)}.vt i{position:absolute;top:0;bottom:0;border-radius:3px}.vt s{position:absolute;top:-5px;bottom:-5px;border-left:2px dashed var(--vt)}.vt em{position:absolute;top:0;transform:translateX(-50%);font-style:normal;font-size:12px;color:var(--vm);white-space:nowrap}.vmk .vt{background:none;height:15px}.vf .vt{background:none}.vr>b{color:var(--vt);text-align:right;white-space:nowrap;font-weight:600}.vz .c0{background:var(--v0)}.vz .c1{background:var(--v1)}.vz .c2{background:var(--v2)}.vz .c3{background:var(--v3)}.vz .neg{background:var(--vneg)}.vz .tot{background:var(--vtot)}.vsp{display:flex;height:22px;border-radius:4px;overflow:hidden;background:var(--vtr)}.vsp i{display:block;height:100%}.vlg{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:5px}.vlg li{display:grid;grid-template-columns:12px minmax(0,1fr) auto 3.2em;gap:8px;align-items:center;font-size:14px;color:var(--vm)}.vlg li i{width:12px;height:12px;border-radius:3px}.vlg b{color:var(--vt);font-weight:600}.vlg span{text-align:right}.gauge{width:100%;max-width:280px;display:block;margin:0 auto}.gauge path{fill:none;stroke-width:16}.gauge .zg{stroke:var(--zg)}.gauge .za{stroke:var(--za)}.gauge .zr{stroke:var(--zr)}.gauge .gn{stroke:var(--vt);stroke-width:4;stroke-linecap:round}.gauge .gh{fill:var(--vt)}.gauge .gt{fill:var(--vt);font-size:21px;font-weight:700}.gauge .gm{fill:var(--vm);font-size:11px}svg.radar{width:100%;max-width:440px;display:block;margin:0 auto}.radar .rg{fill:none;stroke:var(--vtr2)}.radar .rp{fill:var(--rpf);stroke:var(--v0);stroke-width:2.5}.radar .rd{fill:var(--v0)}.radar .rl{fill:var(--vm);font-size:12.5px;font-weight:600}`;
+document.head.insertAdjacentHTML('beforeend','<style>'+VZCSS+'</style>');
+const gbp=(x,d=0)=>(x<0?'−£':'£')+fmt(Math.abs(x),d);
+const gauge=s=>{const cx=120,cy=118,R=92,f=x=>Math.max(0,Math.min(1,(x-s.min)/(s.max-s.min))),P=q=>[cx-R*Math.cos(q*Math.PI),cy-R*Math.sin(q*Math.PI)];
+ let a=0,arcs='';for(const [to,c] of s.zones){const b=f(Math.min(to,s.max));if(b>a){const [x1,y1]=P(a),[x2,y2]=P(b);arcs+=`<path class="z${c}" d="M${x1.toFixed(1)} ${y1.toFixed(1)}A${R} ${R} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}"/>`;a=b}if(a>=1)break}
+ const q=f(s.v),nx=cx-(R-22)*Math.cos(q*Math.PI),ny=cy-(R-22)*Math.sin(q*Math.PI);
+ return`<svg class="gauge" viewBox="0 0 240 150" role="img" aria-label="${esc(s.title)}: ${esc(s.text)}">${arcs}<line class="gn" x1="${cx}" y1="${cy}" x2="${nx.toFixed(1)}" y2="${ny.toFixed(1)}"/><circle class="gh" cx="${cx}" cy="${cy}" r="7"/><text class="gt" x="${cx}" y="${cy+28}" text-anchor="middle">${esc(s.text)}</text><text class="gm" x="${cx-R}" y="${cy+18}" text-anchor="middle">${fmt(s.min)}</text><text class="gm" x="${cx+R}" y="${cy+18}" text-anchor="middle">${fmt(s.max)}</text></svg>`};
+const vizHTML=s=>{if(!s)return'';const ok=x=>typeof x==='number'&&isFinite(x),cap=s.title?`<figcaption>${esc(s.title)}</figcaption>`:'';
+ if(s.t==='gauge')return ok(s.v)?`<figure class="vz">${cap}${gauge(s)}</figure>`:'';
+ const it=s.items||[];if(!it.length||!it.every(r=>ok(r[1])))return'';
+ if(s.t==='split'){const tot=it.reduce((a,r)=>a+Math.max(0,r[1]),0);if(!(tot>0))return'';
+  return`<figure class="vz">${cap}<div class="vsp">${it.map((r,i)=>`<i class="c${i%4}" style="width:${(Math.max(0,r[1])/tot*100).toFixed(2)}%"></i>`).join('')}</div><ul class="vlg">${it.map((r,i)=>`<li><i class="c${i%4}"></i>${esc(r[0])}<b>${esc(r[2])}</b><span>${fmt(Math.max(0,r[1])/tot*100,0)}%</span></li>`).join('')}</ul></figure>`}
+ let lo=0,hi=0,run=0;const seg=[];
+ for(const r of it){let a,b,c;if(s.t==='water'){if(r[3]==='t'){a=0;b=r[1];run=r[1];c='tot'}else{a=run;b=run+r[1];run=b;c=r[1]<0?'neg':'c0'}}else{a=0;b=r[1];c=r[3]||(r[1]<0?'neg':'c0')}
+  seg.push([Math.min(a,b),Math.max(a,b),c]);lo=Math.min(lo,a,b);hi=Math.max(hi,a,b)}
+ const mk=s.mark&&ok(s.mark[0])?s.mark:null;if(mk)hi=Math.max(hi,mk[0]);if(s.t==='funnel')lo=0;
+ const span=hi-lo||1,X=x=>(x-lo)/span*100,ms=mk?`<s style="left:${X(mk[0]).toFixed(2)}%"></s>`:'';
+ const rows=it.map((r,i)=>{let L,W,c;if(s.t==='funnel'){W=Math.max(3,r[1]/(hi||1)*100);L=(100-W)/2;c=i%2?'c1':'c0'}else{L=X(seg[i][0]);W=Math.max(.6,X(seg[i][1])-L);c=seg[i][2]}
+  return`<div class="vr"><span class="vl">${esc(r[0])}</span><span class="vt"><i class="${c}" style="left:${L.toFixed(2)}%;width:${W.toFixed(2)}%"></i>${ms}</span><b>${esc(r[2])}</b></div>`}).join('');
+ return`<figure class="vz${s.t==='funnel'?' vf':''}">${cap}${rows}${mk?`<div class="vr vmk"><span class="vl"></span><span class="vt"><em style="left:${X(mk[0]).toFixed(2)}%">${esc(mk[1])}</em></span><b></b></div>`:''}</figure>`};
+const VIZ={
+ quick:v=>{const fte=v.vol/v.rate/(v.shift*v.util/100),head=fte/(1-v.abs/100);return{t:'water',title:'How the headcount builds up',items:[['FTE on the floor',fte,fmt(fte,1),'t'],['Absence and holiday cover',head-fte,'+'+fmt(head-fte,1)],['People to roster',head,fmt(head,1),'t']]}},
+ trailer:v=>{const a=Math.floor(v.tw/v.pw)*Math.floor(v.tl/v.pl),b=Math.floor(v.tw/v.pl)*Math.floor(v.tl/v.pw),floor=Math.max(a,b)*v.st,wl=Math.floor(v.pay/v.wt);return{t:'bars',title:'What limits this load (pallets)',items:[['By floor space',floor,fmt(floor),floor<=wl?'c0':'c1'],['By weight',wl,fmt(wl),wl<floor?'c0':'c1'],['On this load',v.n,fmt(v.n),'c2']]}},
+ otif:v=>({t:'split',title:'Where the failed orders came from',items:[['Late only',v.late-v.both,fmt(v.late-v.both)],['Short only',v.short-v.both,fmt(v.short-v.both)],['Late and short',v.both,fmt(v.both)]]}),
+ cost:v=>({t:'split',title:'Where the cost goes',items:[['Labour',v.lab,gbp(v.lab)],['Transport',v.tr,gbp(v.tr)],['Site overheads',v.oh,gbp(v.oh)],['Packaging and consumables',v.pk,gbp(v.pk)]]}),
+ stock:v=>{const d=v.soh/v.dd;return{t:'gauge',title:'Days of cover',v:d,min:0,max:Math.max(30,Math.ceil(d/10)*10),zones:[[3,'r'],[21,'g'],[Infinity,'a']],text:fmt(d,1)+' days'}},
+ space:v=>{const p=v.occ/(v.loc-v.blk)*100;return{t:'gauge',title:'How full the racking is',v:p,min:0,max:100,zones:[[60,'a'],[85,'g'],[90,'a'],[100,'r']],text:fmt(p,1)+'%'}},
+ margin:v=>{if(v.tm>=100||v.price<=0||v.cost<=0)return null;const p=v.cost/(1-v.tm/100);return{t:'bars',title:'Cost and price per unit',items:[['Cost',v.cost,gbp(v.cost,2),'c1'],['Current price',v.price,gbp(v.price,2)],['Price for target margin',p,gbp(p,2),'c2']]}},
+ cts:v=>{const del=v.drops*(v.dmin+v.smin)/60*v.vrate,wh=v.cases*v.pick,ad=v.drops*v.adm,gp=v.rev*v.gm/100,net=gp-del-wh-ad;return{t:'water',title:'Monthly gross profit after the cost to serve',items:[['Gross profit',gp,gbp(gp),'t'],['Delivery',-del,gbp(-del)],['Warehouse',-wh,gbp(-wh)],['Order processing',-ad,gbp(-ad)],['Left after serving',net,gbp(net),'t']]}},
+ cpl:v=>{const cr=v.rev*v.days/365*v.coc/100,net=v.rev-v.reb-v.cogs-v.waste-v.del-v.wh-v.sa-cr;return{t:'water',title:'From revenue to net contribution (year)',items:[['Revenue',v.rev,gbp(v.rev),'t'],['Rebates and promotions',-v.reb,gbp(-v.reb)],['Product cost',-v.cogs,gbp(-v.cogs)],['Credits and waste',-v.waste,gbp(-v.waste)],['Delivery',-v.del,gbp(-v.del)],['Warehouse and handling',-v.wh,gbp(-v.wh)],['Sales and admin',-v.sa,gbp(-v.sa)],['Cost of credit',-cr,gbp(-cr)],['Net contribution',net,gbp(net),'t']]}},
+ rate:v=>{if(v.mg>=100)return null;const base=v.space/(v.pos*v.occ/100)/52,ov=base*v.oh/100,st=base*(1+v.oh/100)/(1-v.mg/100);return{t:'split',title:"What's in the storage rate",items:[['Cost',base,gbp(base,2)],['Overhead',ov,gbp(ov,2)],['Margin',st-base-ov,gbp(st-base-ov,2)]]}},
+ landed:v=>{const L=(p,d,q,w,t)=>(p+d/q)/(1-w/100)-p*(t/365)*(v.coc/100),a=L(v.ap,v.ad,v.aq,v.aw,v.at),b=L(v.bp,v.bd,v.bq,v.bw,v.bt);return{t:'bars',title:'Headline price against landed cost (per unit)',items:[['Supplier A price',v.ap,gbp(v.ap,3),'c1'],['Supplier A landed',a,gbp(a,3)],['Supplier B price',v.bp,gbp(v.bp,3),'c1'],['Supplier B landed',b,gbp(b,3)]]}},
+ pricechg:v=>{const gp=(v.p-v.c)*v.v,u=v.p*(1+v.pc/100)-v.c*(1+v.cc/100);if(v.p<=v.c||u<=0)return null;const v2=gp/u;return{t:'bars',title:'Volume to keep the same gross profit',items:[['Volume now',v.v,fmt(v.v),'c1'],['Volume needed',v2,fmt(Math.ceil(v2))]]}},
+ latepay:v=>{const i=v.amt*(8+v.base)/100*v.days/365,fx=v.amt<1000?40:v.amt<10000?70:100;return{t:'split',title:'What you can claim',items:[['Statutory interest',i,gbp(i,2)],['Fixed sum',fx,gbp(fx)]]}},
+ wc:v=>{const db=v.sales*v.dso/365,st=v.cogs*v.dio/365,cr=v.cogs*v.dpo/365;return{t:'water',title:'Cash tied up in working capital',items:[['Debtors',db,gbp(db)],['Stock',st,'+'+gbp(st)],['Creditors',-cr,gbp(-cr)],['Cash tied up',db+st-cr,gbp(db+st-cr),'t']]}},
+ pipeline:v=>{const s=[['Won',v.won],['Verbal yes',v.v*v.vp/100],['Negotiation',v.n*v.np/100],['Proposal sent',v.p*v.pp/100],['Qualified',v.q*v.qp/100]],f=s.reduce((a,b)=>a+b[1],0);return{t:'water',title:'Forecast build-up against target',mark:[v.target,'Target '+gbp(v.target)],items:[...s.map(([l,x],i)=>[l,x,(i?'+':'')+gbp(x)]),['Forecast',f,gbp(f),'t']]}},
+ funnel:v=>{const d=Math.ceil(v.target/v.deal),p=Math.ceil(d/(v.win/100)),m=Math.ceil(p/(v.m2p/100)),c=Math.ceil(m/(v.c2m/100));return{t:'funnel',title:'Activity needed this year',items:[['Contacts',c,fmt(c)],['Meetings',m,fmt(m)],['Proposals',p,fmt(p)],['New customers',d,fmt(d)]]}},
+ campaign:v=>{const gp=v.leads*v.conv/100*v.rev*v.gm/100;return{t:'bars',title:'Year-one cost against gross profit',items:[['Campaign cost',v.cost,gbp(v.cost),'c1'],['First-year gross profit',gp,gbp(gp)]]}},
+ clv:v=>{if(v.ret>=100)return null;const clv=v.rev*v.gm/100/(1-v.ret/100);return{t:'bars',title:'Cost to win against lifetime value',items:[['Cost to win a customer',v.cac,gbp(v.cac),'c1'],['Lifetime gross profit',clv,gbp(clv)]]}}
+};
+const vizFor=(k,v)=>{try{return VIZ[k]?vizHTML(VIZ[k](v)):''}catch(e){return''}};
+const radar=(vals,labels)=>{const n=vals.length,cx=220,cy=150,R=100,ang=i=>-Math.PI/2+i*2*Math.PI/n,P=(i,r)=>[cx+r*Math.cos(ang(i)),cy+r*Math.sin(ang(i))],F=p=>p.map(v=>v.toFixed(1)).join(',');
+ let g='';for(let k=1;k<=5;k++)g+=`<polygon class="rg" points="${vals.map((_,i)=>F(P(i,R*k/5))).join(' ')}"/>`;
+ for(let i=0;i<n;i++){const [x,y]=P(i,R);g+=`<line class="rg" x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`}
+ const pts=vals.map((v,i)=>P(i,R*Math.max(0,Math.min(5,v||0))/5));
+ g+=`<polygon class="rp" points="${pts.map(F).join(' ')}"/>`+pts.map(p=>`<circle class="rd" cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="3.5"/>`).join('');
+ g+=labels.map((l,i)=>{const [x,y]=P(i,R+16),c=Math.cos(ang(i)),sn=Math.sin(ang(i)),an=Math.abs(c)<.2?'middle':c>0?'start':'end',w=String(l).split(' '),h=Math.ceil(w.length/2),lines=l.length>12&&w.length>1?[w.slice(0,h).join(' '),w.slice(h).join(' ')]:[l],dy=sn<-.5?-(lines.length-1)*14:sn>.5?10:4-(lines.length-1)*7;
+  return`<text class="rl" x="${x.toFixed(1)}" y="${(y+dy).toFixed(1)}" text-anchor="${an}">${lines.map((t,j)=>`<tspan x="${x.toFixed(1)}" dy="${j?14:0}">${esc(t)}</tspan>`).join('')}</text>`}).join('');
+ return`<svg class="radar" viewBox="0 0 440 300" role="img" aria-label="Scores by area, out of 5">${g}</svg>`};
+const lineSVG=(r,lo,hi)=>{const W=560,H=190,m=40,mn=Math.min(lo,...r)-1,mx=Math.max(hi,...r)+1,y=v=>H-14-(v-mn)/(mx-mn)*(H-28),x=i=>m+i*(W-m-10)/Math.max(1,r.length-1),bad=v=>v<lo||v>hi;
+ return`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto" role="img" aria-label="Readings against limits"><rect x="${m}" y="${y(hi).toFixed(1)}" width="${W-m-10}" height="${Math.max(0,y(lo)-y(hi)).toFixed(1)}" fill="#e6f6ee"/><text x="2" y="${(y(hi)+4).toFixed(1)}" font-size="12" fill="#55627a">${fmt(hi,1)}°C</text><text x="2" y="${(y(lo)+4).toFixed(1)}" font-size="12" fill="#55627a">${fmt(lo,1)}°C</text><polyline fill="none" stroke="#0c1e3c" stroke-width="2" points="${r.map((v,i)=>x(i).toFixed(1)+','+y(v).toFixed(1)).join(' ')}"/>${r.map((v,i)=>`<circle cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="${bad(v)?5:3}" fill="${bad(v)?'#c4281c':'#0c1e3c'}"/>`).join('')}</svg>`};
+
+/* ---------- reports to share ---------- */
+const RCSS=`*{box-sizing:border-box}body{margin:0;font:15px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#0c1e3c;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}:root{--v0:#1f4e8c;--v1:#f2b705;--v2:#8fb2ff;--v3:#2a9d8f;--vneg:#d1495b;--vtot:#0c1e3c;--vtr:#eef2f7;--vtr2:#d5dce7;--vt:#0c1e3c;--vm:#55627a;--zg:#127a45;--za:#d39a00;--zr:#c4281c;--rpf:rgb(242 183 5 / .35)}.rh{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#0c1e3c;color:#fff;padding:18px 32px}.rb{display:flex;align-items:center;gap:12px;font-weight:700;font-size:17px}.rb svg{width:34px;height:34px;flex:none}.rd{color:#c6d3ea;font-size:14px;white-space:nowrap}.hz{height:8px;background:repeating-linear-gradient(-45deg,#ffc72c 0 14px,#0c1e3c 14px 28px)}main{max-width:920px;margin:0 auto;padding:28px 32px 6px}.rk{margin:0;color:#8a6a00;font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.07em}h1{font-size:30px;line-height:1.15;margin:6px 0 4px;letter-spacing:-.01em}.rby{margin:0 0 6px;color:#55627a}h2{font-size:18px;margin:28px 0 10px;padding-top:14px;border-top:2px solid #0c1e3c}h3{font-size:16px;margin:16px 0 6px}.rhero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:26px;align-items:center;background:#f4f7fb;border:1px solid #e3e8f0;border-left:6px solid #ffc72c;border-radius:10px;padding:20px 22px;margin:18px 0}.big{font-size:50px;font-weight:700;line-height:1;letter-spacing:-.02em}.big small{font-size:16px;margin-left:6px;font-weight:600;letter-spacing:0;color:#55627a}.lead{margin:10px 0 0;font-size:16px}table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #dde3ec;vertical-align:top}th{background:#0c1e3c;color:#fff;font-weight:600}td.n,th.n{text-align:right;white-space:nowrap}.u{color:#55627a}.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}.kv div{border:1px solid #dde3ec;border-radius:8px;padding:10px 12px;font-size:13px;color:#55627a}.kv b{display:block;font-size:19px;color:#0c1e3c}.tally div{border:0;color:#fff;font-size:14px}.tally div b{color:#fff;font-size:30px}.tally .g{background:#127a45}.tally .a{background:#a86a00}.tally .r{background:#c4281c}.tag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12.5px;font-weight:600;color:#fff;white-space:nowrap}.tag.g{background:#127a45}.tag.a{background:#a86a00}.tag.r{background:#c4281c}.vt i.zg{background:#127a45}.vt i.za{background:#d39a00}.vt i.zr{background:#c4281c}.vt i.zn{background:#8a94a6}ul{margin:4px 0;padding-left:20px}.work{color:#55627a;font-size:13.5px}footer{max-width:920px;margin:26px auto 30px;padding:14px 32px 0;border-top:1px solid #dde3ec;color:#55627a;font-size:12.5px}footer p{margin:0 0 4px}@media(max-width:640px){.rhero{grid-template-columns:1fr}.rh,main,footer{padding-left:18px;padding-right:18px}}@media print{.rh{padding:12px 18px}main{padding:16px 18px 0}h2{break-after:avoid}table,figure,.rhero,.kv{break-inside:avoid}}`;
+const fnSafe=s=>String(s).replace(/[^\p{L}\p{N} ._-]+/gu,' ').replace(/\s+/g,' ').trim();
+const nTxt=v=>v===''||v==null?'–':isFinite(+v)?(+v).toLocaleString('en-GB',{maximumFractionDigits:3}):String(v);
+const unitTxt=(u,v)=>u==='£'?'£'+nTxt(v):u==='%'?nTxt(v)+'%':u==='text'?String(v):`${nTxt(v)} ${u}`;
+const repDoc=(kind,title,body)=>{const d=meDate(),who=meWho(),top=meLine();
+ return`<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(title)}${top?' · '+esc(top):''}</title><style>${RCSS}${VZCSS}</style></head><body><header class="rh"><div class="rb">${LOGO}<span>${esc(top||'The Ops Hub')}</span></div><div class="rd">${esc(d)}</div></header><div class="hz"></div><main><p class="rk">${esc(kind)}</p><h1>${esc(title)}</h1>${who?`<p class="rby">Prepared by ${esc(who)}</p>`:''}${body}</main><footer><p>Made with The Ops Hub, a free toolkit for operations, commercial and sales teams. Figures as entered on ${esc(d)}; check them before you rely on them.</p><p>To keep a PDF copy, open this file in a browser, choose Print, then Save as PDF.</p></footer></body></html>`};
+const saveFile=async(name,data,type,el)=>{try{const blob=new Blob([data],{type});
+ if(dlns){await dlns.save({filename:name,data:blob});el.textContent='Report saved. Open it in any browser to view, print or share.'}
+ else if(!window.claude){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);el.textContent='Report downloaded. Open it in any browser to view, print or share.'}
+ else throw{code:'unavailable'}}catch(e){el.textContent=e&&e.code==='declined'?'Cancelled.':'Saving is not available in this view. Open the page in a browser.'}
+ setTimeout(()=>el.textContent='',7000)};
+const repSave=(title,html,el)=>saveFile(fnSafe(`${title} - ${ME.co||'Ops Hub'} - ${cpToday()}`)+'.html',html,'text/html',el);
+const repCalc=(k,el)=>{const t=TOOLS[k];if(!t)return;if(t.custom)return repLabour(el);const v={};for(const [key,,u,d] of t.f){const x=(tvals[k]||{})[key]??d;v[key]=u==='text'?String(x):(x===''?NaN:Number(x))}
+ let o;try{o=t.calc(v)}catch(e){o=null}if(!o||o.big==='–'||!o.kv){el.textContent='Check the inputs first.';setTimeout(()=>el.textContent='',4000);return}
+ const vz=o.chart?`<figure class="vz"><figcaption>Readings against limits</figcaption>${lineSVG(o.chart.r,o.chart.lo,o.chart.hi)}</figure>`:vizFor(k,v);
+ const body=`<section class="rhero"><div><div class="big">${esc(o.big)}<small>${esc(o.unit)}</small></div><p class="lead">${esc(o.lead)}</p></div>${vz?`<div>${vz}</div>`:''}</section>${o.kv.length?`<div class="kv">${o.kv.map(([a,b])=>`<div>${esc(a)}<b>${esc(b)}</b></div>`).join('')}</div>`:''}<h2>Figures used</h2><table><tbody>${t.f.map(([key,l,u])=>`<tr><td>${esc(l)}</td><td class="n">${esc(unitTxt(u,v[key]))}</td></tr>`).join('')}</tbody></table>${o.work?`<h2>How it is worked out</h2><p class="work">${esc(o.work)}</p>`:''}`;
+ repSave(t.name+' report',repDoc('Calculator report',t.name,body),el)};
+const repLabour=el=>{const c=lpCalc(),T=c.t,net=T.am.gap+T.pm.gap;
+ const vz=vizHTML({t:'bars',title:'Heads spare (+) or short (−) by area, both shifts',items:c.rows.map(o=>{const g=o.am.gap+o.pm.gap;return[o.a.n,g,(g>0?'+':'')+fmt(g,1),g<0?'neg':'c0']})});
+ const body=`<section class="rhero"><div><div class="big">${fmt(Math.abs(net),1)}<small>heads ${net<-0.05?'short':'spare'} across both shifts</small></div><p class="lead">${c.worst&&c.worst.g<-0.05?`Biggest gap: ${esc(c.worst.n)} on the ${c.worst.k.toUpperCase()} shift, ${fmt(-c.worst.g,1)} heads short.`:'Every area is covered on both shifts.'}</p></div><div>${vz}</div></section><div class="kv"><div>AM heads needed / on shift<b>${fmt(T.am.need+T.am.ind,1)} / ${fmt(T.am.av+T.am.ind,0)}</b></div><div>PM heads needed / on shift<b>${fmt(T.pm.need+T.pm.ind,1)} / ${fmt(T.pm.av+T.pm.ind,0)}</b></div><div>Direct hours needed<b>${fmt(T.am.hrs+T.pm.hrs,1)}</b></div><div>People to roster, incl. absence<b>${fmt(Math.ceil(c.roster),0)}</b></div></div><h2>By area</h2><table><thead><tr><th>Area</th><th class="n">AM needed</th><th class="n">AM on shift</th><th class="n">PM needed</th><th class="n">PM on shift</th><th class="n">Over / short</th><th class="n">Productivity vs plan</th></tr></thead><tbody>${c.rows.map(o=>{const g=o.am.gap+o.pm.gap;return`<tr><td>${esc(o.a.n)}</td><td class="n">${fmt(o.am.heads,1)}</td><td class="n">${fmt(o.am.av,0)}</td><td class="n">${fmt(o.pm.heads,1)}</td><td class="n">${fmt(o.pm.av,0)}</td><td class="n">${g<-0.05?`<span class="tag r">${fmt(g,1)}</span>`:(g>0?'+':'')+fmt(g,1)}</td><td class="n">${o.prod!=null?fmt(o.prod,0)+'%':'–'}</td></tr>`}).join('')}</tbody></table><p class="work">Settings: AM shift ${esc(nTxt(LP.set.amH))} paid hours, PM shift ${esc(nTxt(LP.set.pmH))} paid hours, ${esc(nTxt(LP.set.util))}% utilisation, ${esc(nTxt(LP.set.abs))}% absence and holiday allowance, ${esc(nTxt(LP.set.indAm))} AM and ${esc(nTxt(LP.set.indPm))} PM indirect heads.</p>`;
+ repSave('Labour plan',repDoc('Labour plan report','Labour plan',body),el)};
+const repHealth=el=>{const avg=H.map(r=>{const s=r.filter(Boolean);return s.length?s.reduce((a,b)=>a+b,0)/s.length:0}),all=H.flat().filter(Boolean),tot=all.length?all.reduce((a,b)=>a+b,0)/all.length:0,N=HQ.reduce((a,h)=>a+h[1].length,0),tg=s=>s>=4?'g':s>=3?'a':'r';
+ if(!all.length){el.textContent='Score at least one statement first.';return}
+ const pri=HQ.map((h,i)=>[h,avg[i]]).filter(x=>x[1]&&x[1]<3.5).sort((a,b)=>a[1]-b[1]);
+ const body=`<section class="rhero"><div><div class="big">${fmt(tot/5*100,0)}<small>% overall</small></div><p class="lead">${lvl(tot)} overall. ${all.length} of ${N} statements scored.</p></div><div>${radar(avg,HQ.map(h=>h[0]))}</div></section><h2>Scores by area</h2><table><thead><tr><th>Area</th><th class="n">Score out of 5</th><th>Level</th></tr></thead><tbody>${HQ.map((h,i)=>`<tr><td>${esc(h[0])}</td><td class="n">${avg[i]?fmt(avg[i],1):'–'}</td><td>${avg[i]?`<span class="tag ${tg(avg[i])}">${lvl(avg[i])}</span>`:'Not scored'}</td></tr>`).join('')}</tbody></table><h2>Where to focus first</h2>${pri.length?pri.slice(0,3).map(([h,s])=>`<h3>${esc(h[0])} <span class="tag ${tg(s)}">${fmt(s,1)} / 5</span></h3><ul>${h[2].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join(''):'<p>Every area scores 3.5 or above. Pick the lowest single statement and set a 90-day target for it.</p>'}<h2>Every statement</h2><table><thead><tr><th>Area</th><th>Statement</th><th class="n">Score</th></tr></thead><tbody>${HQ.flatMap((h,i)=>h[1].map((q,j)=>`<tr><td>${esc(h[0])}</td><td>${esc(q)}</td><td class="n">${H[i][j]||'–'}</td></tr>`)).join('')}</tbody></table>`;
+ repSave('Operations health check',repDoc('Health check report','Operations health check',body),el)};
+const repKPI=el=>{const rows=K.map(r=>{const has=r[3]!==''&&r[4]!==''&&isFinite(+r[3])&&isFinite(+r[4]),t=+r[3],a=+r[4],s=has?rag(r[2],t,a):'';let ix=null;if(has)ix=t===0?(a===0?1:null):r[2]==='higher'?a/t:(a===0?1.5:t/a);return{r,t,a,s,ix,has}});
+ if(!rows.length){el.textContent='Add a KPI first.';return}
+ const c={g:0,a:0,r:0};for(const x of rows)if(x.s)c[x.s]++;
+ const bars=rows.map(x=>{const w=x.ix==null?0:Math.max(0,Math.min(1.5,x.ix))/1.5*100;return`<div class="vr"><span class="vl">${esc(x.r[0])}</span><span class="vt"><i class="z${x.s||'n'}" style="left:0;width:${w.toFixed(1)}%"></i><s style="left:66.67%"></s></span><b>${x.ix==null?'–':fmt(x.ix*100,0)+'%'}</b></div>`}).join('');
+ const body=`<div class="kv tally"><div class="g"><b>${c.g}</b>on target</div><div class="a"><b>${c.a}</b>within 5%</div><div class="r"><b>${c.r}</b>off target</div></div><h2>Performance against target</h2><figure class="vz">${bars}<div class="vr vmk"><span class="vl"></span><span class="vt"><em style="left:66.67%">Target</em></span><b></b></div></figure><p class="work">100% means on target. Where lower is better the score is target ÷ actual, so a result worse than target shows below 100%. Bars stop at 150%.</p><h2>Scorecard</h2><table><thead><tr><th>KPI</th><th>Better when</th><th class="n">Target</th><th class="n">Actual</th><th class="n">Gap</th><th>Status</th></tr></thead><tbody>${rows.map(x=>`<tr><td>${esc(x.r[0])}${x.r[1]?` <span class="u">(${esc(x.r[1])})</span>`:''}</td><td>${x.r[2]==='higher'?'Higher':'Lower'}</td><td class="n">${esc(nTxt(x.r[3]))}</td><td class="n">${esc(nTxt(x.r[4]))}</td><td class="n">${x.has?(x.a-x.t>0?'+':'')+nTxt(+(x.a-x.t).toFixed(3)):'–'}</td><td>${x.s?`<span class="tag ${x.s}">${RN[x.s]}</span>`:'–'}</td></tr>`).join('')}</tbody></table>`;
+ repSave('KPI scorecard',repDoc('KPI report','KPI scorecard',body),el)};
+$('#krep').addEventListener('click',()=>repKPI($('#kmsg')));
+
+/* ---------- personal front page ---------- */
+const isoWeek=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())),day=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-day);const y0=new Date(Date.UTC(t.getUTCFullYear(),0,1));return Math.ceil(((t-y0)/864e5+1)/7)};
+const ttWeek=()=>{const w=Math.min(52,isoWeek(new Date()));return DOCS.find(d=>d.id==='tt-'+String(w).padStart(2,'0'))};
+const goTool=k=>{if(!TOOLS[k])return;tcur=k;save('tool',k);for(const x of $('#ttabs').querySelectorAll('button'))x.setAttribute('aria-pressed',x.dataset.t===k);goV('tools')};
+const drawWeek=()=>{const el=$('#week');if(!el)return;const t=cpToday(),wk=isoWeek(new Date()),it=[];
+ $('#wkd').textContent=`Week ${wk} · ${new Date().toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'})}`;
+ const tt=ttWeek();if(tt)it.push(`<li><span class="wi y">${IC.hat}</span><div><button type="button" class="lk" data-wdoc="${esc(tt.id)}">${esc(tt.title.replace(/^Toolbox talk \d+:\s*/,''))}</button><small>Toolbox talk of the week</small></div></li>`);
+ const cal=CP.cal.map(c=>{const n=cpCalNext(c);return{c,n,s:cpStat(n)}}).filter(x=>x.s[0]==='od'||x.s[0]==='ds').sort((a,b)=>a.n<b.n?-1:1);
+ for(const x of cal.slice(0,3))it.push(`<li><span class="wi ${x.s[0]==='od'?'r':'a'}">${IC.cal}</span><div><button type="button" class="lk" data-wcp="calendar">${esc(x.c.t||'Inspection')}${x.c.asset?' · '+esc(x.c.asset):''}</button><small>${esc(x.s[1])}</small></div></li>`);
+ if(cal.length>3)it.push(`<li><span class="wi a">${IC.cal}</span><div><button type="button" class="lk" data-wcp="calendar">${cal.length-3} more inspection${cal.length-3>1?'s':''} due</button><small>See the calendar</small></div></li>`);
+ const open=CP.actions.filter(a=>a.st!=='done'),od=open.filter(a=>a.due&&a.due<t);
+ if(open.length)it.push(`<li><span class="wi ${od.length?'r':'b'}">${IC.clip}</span><div><button type="button" class="lk" data-wcp="actions">${open.length} open action${open.length>1?'s':''}</button><small>${od.length?od.length+' overdue':'None overdue'}</small></div></li>`);
+ const tr=CP.train.filter(r=>r.exp&&cpDays(t,r.exp)<=60),tex=tr.filter(r=>r.exp<t).length;
+ if(tr.length)it.push(`<li><span class="wi ${tex?'r':'a'}">${IC.people}</span><div><button type="button" class="lk" data-wcp="training">${tr.length} training record${tr.length>1?'s':''} to renew</button><small>${tex?tex+' already expired':'Expiring within 60 days'}</small></div></li>`);
+ if(!cal.length&&!open.length&&!tr.length)it.push(`<li><span class="wi g">${IC.ok}</span><div><a href="#compliance">Nothing due on site</a><small>Add inspection dates, actions and training in Compliance and they show up here.</small></div></li>`);
+ const law=LAW.filter(l=>l.d>today&&l.kind!=='cons'&&l.kind!=='guide').sort((a,b)=>a.d<b.d?-1:1)[0];
+ if(law)it.push(`<li><span class="wi b">${IC.law}</span><div><a href="#updates">${esc(law.t)}</a><small>Law change · ${esc(dTxt(law.d,law.label))}</small></div></li>`);
+ el.innerHTML=it.join('')};
+window.__w=()=>drawWeek();
+$('#week').addEventListener('click',e=>{const d=e.target.closest('[data-wdoc]');if(d)return openDoc(d.dataset.wdoc);const c=e.target.closest('[data-wcp]');if(c){cpTab=c.dataset.wcp;save('cp.tab',cpTab);goV('compliance')}});
+$('#quick').addEventListener('click',e=>{const a=e.target.closest('[data-qk]');if(!a)return;e.preventDefault();const k=a.dataset.qk;
+ if(k==='tt'){const tt=ttWeek();if(tt)openDoc(tt.id);else goV('documents');return}
+ if(k==='ra'){goV('documents',()=>{dcat='Health & safety';dtype='Risk assessment';dq='';$('#dsearch').value='';drawD()});return}
+ goTool(k)});
+$('#bigs').addEventListener('click',()=>$('#hsearch').click());
+
 const drawChart=(s,c)=>{const W=s.clientWidth,H=s.clientHeight,r=c.r;if(!r.length||!W){s.innerHTML='';return}const m=24,lo=Math.min(c.lo,...r)-1,hi=Math.max(c.hi,...r)+1,y=v=>H-8-(v-lo)/(hi-lo)*(H-16),x=i=>m+i*(W-m-8)/Math.max(1,r.length-1);
 s.innerHTML=`<rect x="${m}" y="${y(c.hi)}" width="${W-m-8}" height="${Math.max(0,y(c.lo)-y(c.hi))}" fill="#ffffff22"/><text x="0" y="${y(c.hi)+5}" fill="#dfe8ff" font-size="13">${fmt(c.hi)}</text><text x="0" y="${y(c.lo)+5}" fill="#dfe8ff" font-size="13">${fmt(c.lo)}</text><polyline fill="none" stroke="#fff" stroke-width="2" points="${r.map((v,i)=>x(i)+','+y(v)).join(' ')}"/>${r.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="${v<c.lo||v>c.hi?5:3}" fill="${v<c.lo||v>c.hi?'#f26a1b':'#fff'}"/>`).join('')}`};
 let ro=null;
 const drawT=()=>{const t=TOOLS[tcur],v0=tvals[tcur]||{};if(t.custom){if(ro){ro.disconnect();ro=null}drawLP($('#tbody'));return}
-$('#tbody').innerHTML=`<div class="calc"><form class="form panel" id="tform">${t.f.map(([k,l,u,d])=>{const val=v0[k]??d;return u==='text'?`<div class="f"><label for="t-${k}">${l}</label><textarea id="t-${k}" name="${k}" rows="5">${esc(val)}</textarea></div>`:`<div class="f"><label for="t-${k}">${l}</label><div class="row"><input id="t-${k}" name="${k}" type="number" inputmode="decimal" step="any" value="${esc(val)}"><span class="u">${u}</span></div></div>`}).join('')}<div><button type="button" class="btn o" id="treset">Reset to examples</button></div></form><div class="res tool" id="tres"></div></div>`;
+$('#tbody').innerHTML=`<div class="calc"><form class="form panel" id="tform">${t.f.map(([k,l,u,d])=>{const val=v0[k]??d;return u==='text'?`<div class="f"><label for="t-${k}">${l}</label><textarea id="t-${k}" name="${k}" rows="5">${esc(val)}</textarea></div>`:`<div class="f"><label for="t-${k}">${l}</label><div class="row"><input id="t-${k}" name="${k}" type="number" inputmode="decimal" step="any" value="${esc(val)}"><span class="u">${u}</span></div></div>`}).join('')}<div class="btns"><button type="button" class="btn" id="trep"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download report</button><button type="button" class="btn o" id="treset">Reset to examples</button><span class="note" id="tmsg" role="status"></span></div></form><div class="res tool" id="tres"></div></div>`;
 const upd=()=>{const v={};for(const [k,,u,d] of t.f){const el=$('#t-'+k);v[k]=u==='text'?el.value:(el.value===''?NaN:Number(el.value))}tvals[tcur]=v;save('tvals',tvals);
 let o;try{o=t.calc(v)}catch(e){o=null}
 if(!o||(!isFinite(parseFloat(String(o.big).replace(/[£,]/g,'')))&&o.big!=='–')){$('#tres').innerHTML='<p class="lead">Check the inputs: every field needs a number above zero.</p>';return}
-$('#tres').innerHTML=`<div class="big">${o.big}<small>${o.unit}</small></div><p class="lead">${o.lead}</p>${o.meter!=null?`<div class="meter" aria-hidden="true"><i style="width:${Math.max(0,Math.min(100,o.meter))}%"></i></div>`:''}${o.chart?'<div class="fig"><svg id="tsvg" aria-label="Readings against limits"></svg></div>':''}<div class="kv">${o.kv.map(([a,b])=>`<div>${a}<b>${b}</b></div>`).join('')}</div><p class="work">${o.work}</p>`;
+$('#tres').innerHTML=`<div class="big">${o.big}<small>${o.unit}</small></div><p class="lead">${o.lead}</p>${o.meter!=null?`<div class="meter" aria-hidden="true"><i style="width:${Math.max(0,Math.min(100,o.meter))}%"></i></div>`:''}${o.chart?'<div class="fig"><svg id="tsvg" aria-label="Readings against limits"></svg></div>':''}${o.big!=='–'?vizFor(tcur,v):''}<div class="kv">${o.kv.map(([a,b])=>`<div>${a}<b>${b}</b></div>`).join('')}</div><p class="work">${o.work}</p>`;
 if(ro){ro.disconnect();ro=null}if(o.chart){const s=$('#tsvg');ro=new ResizeObserver(()=>drawChart(s,o.chart));ro.observe(s)}};
 $('#tform').addEventListener('input',upd);$('#tform').addEventListener('submit',e=>e.preventDefault());
-$('#treset').addEventListener('click',()=>{delete tvals[tcur];save('tvals',tvals);drawT()});upd()};
+$('#treset').addEventListener('click',()=>{delete tvals[tcur];save('tvals',tvals);drawT()});$('#trep').addEventListener('click',()=>repCalc(tcur,$('#tmsg')));upd()};
 $('#ttabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tcur=b.dataset.t;save('tool',tcur);for(const x of $('#ttabs').querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);drawT()});
 drawT();
 
@@ -976,8 +1407,8 @@ $('#hq').innerHTML=HQ.map(([a,qs],ai)=>`<div class="qa"><h3>${a}</h3>${qs.map((q
 drawR()};
 const drawR=()=>{const avg=H.map(r=>{const s=r.filter(Boolean);return s.length?s.reduce((a,b)=>a+b,0)/s.length:0});const all=H.flat().filter(Boolean),tot=all.length?all.reduce((a,b)=>a+b,0)/all.length:0,pct=tot/5*100;
 const pri=HQ.map((h,i)=>[h,avg[i]]).filter(x=>x[1]&&x[1]<3.5).sort((a,b)=>a[1]-b[1]);
-$('#hrep').innerHTML=`<div class="big">${fmt(pct,0)}<small>% overall</small></div><p class="lead">${all.length} of ${HQ.reduce((a,h)=>a+h[1].length,0)} statements scored. ${tot?lvl(tot)+' overall.':''}</p><div class="bars">${HQ.map((h,i)=>`<div><div class="l"><span>${h[0]}</span><b>${avg[i]?fmt(avg[i],1)+' / 5':'–'}</b></div><div class="meter"><i style="width:${avg[i]/5*100}%"></i></div></div>`).join('')}</div><div class="recs">${pri.length?pri.slice(0,3).map(([h,s])=>`<h4>${h[0]}: ${lvl(s)}</h4><ul>${h[2].map(x=>`<li>${x}</li>`).join('')}</ul>`).join(''):'<h4>No priority areas</h4><p style="margin:0">Every area scores 3.5 or above. Pick the lowest single statement and set a 90-day target for it.</p>'}</div><div class="btns" style="margin-top:0"><button class="btn o" id="hcopy" style="color:var(--ink)">Copy report</button><button class="btn o" id="hclear" style="color:var(--ink)">Clear scores</button><span id="hmsg" role="status"></span></div><p class="work">Example scores shown until you change them.</p>`;
-$('#hcopy').addEventListener('click',()=>copy(`Operations health check: ${fmt(pct,0)}% overall\n`+HQ.map((h,i)=>`${h[0]}: ${avg[i]?fmt(avg[i],1):'-'} / 5`).join('\n')+(pri.length?'\n\nPriorities:\n'+pri.slice(0,3).map(([h])=>h[0]+':\n- '+h[2].join('\n- ')).join('\n'):''),$('#hmsg')));
+$('#hrep').innerHTML=`<div class="big">${fmt(pct,0)}<small>% overall</small></div><p class="lead">${all.length} of ${HQ.reduce((a,h)=>a+h[1].length,0)} statements scored. ${tot?lvl(tot)+' overall.':''}</p>${radar(avg,HQ.map(h=>h[0]))}<div class="bars">${HQ.map((h,i)=>`<div><div class="l"><span>${h[0]}</span><b>${avg[i]?fmt(avg[i],1)+' / 5':'–'}</b></div><div class="meter"><i style="width:${avg[i]/5*100}%"></i></div></div>`).join('')}</div><div class="recs">${pri.length?pri.slice(0,3).map(([h,s])=>`<h4>${h[0]}: ${lvl(s)}</h4><ul>${h[2].map(x=>`<li>${x}</li>`).join('')}</ul>`).join(''):'<h4>No priority areas</h4><p style="margin:0">Every area scores 3.5 or above. Pick the lowest single statement and set a 90-day target for it.</p>'}</div><div class="btns" style="margin-top:0"><button class="btn" id="hdl"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download report</button><button class="btn o" id="hcopy" style="color:var(--ink)">Copy as text</button><button class="btn o" id="hclear" style="color:var(--ink)">Clear scores</button><span id="hmsg" role="status"></span></div><p class="work">Example scores shown until you change them.</p>`;
+$('#hdl').addEventListener('click',()=>repHealth($('#hmsg')));$('#hcopy').addEventListener('click',()=>copy(`Operations health check: ${fmt(pct,0)}% overall\n`+HQ.map((h,i)=>`${h[0]}: ${avg[i]?fmt(avg[i],1):'-'} / 5`).join('\n')+(pri.length?'\n\nPriorities:\n'+pri.slice(0,3).map(([h])=>h[0]+':\n- '+h[2].join('\n- ')).join('\n'):''),$('#hmsg')));
 $('#hclear').addEventListener('click',()=>{H=HQ.map(h=>h[1].map(()=>0));save('health',H);drawH()});};
 $('#hq').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(!b)return;H[+b.dataset.a][+b.dataset.q]=+b.dataset.n;save('health',H);for(const x of b.parentNode.querySelectorAll('button'))x.setAttribute('aria-pressed',x===b);b.parentNode.querySelector('small').textContent='';drawR()});
 drawH();
@@ -1261,7 +1692,7 @@ $('#cp-sum').addEventListener('click',e=>{const b=e.target.closest('[data-go]');
 
 
 /* ---------- What's changed ---------- */
-const LAW=[{"d": "2027-10-01", "label": "2027", "t": "More Employment Rights Act changes during 2027", "x": "Fire and rehire protections (March), bereavement leave including pregnancy loss and a new collective redundancy threshold (April), then flexible working changes and stronger dismissal protection for pregnant women and new mothers (October). Zero-hours reforms have no date yet. Dates can still change.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "tpl-rota"}, {"d": "2027-03-31", "t": "Simpler Recycling: micro-firms and plastic film (England)", "x": "Workplaces with fewer than 10 full-time equivalent employees must separate dry recycling and food waste from general waste. Plastic film collections are also due to start for workplaces from this date.", "src": "GOV.UK", "url": "https://www.gov.uk/guidance/simpler-recycling-workplace-recycling-in-england", "doc": "tpl-waste"}, {"d": "2027-01-01", "t": "Unfair dismissal after six months", "x": "For dismissals from this date, employees can claim ordinary unfair dismissal after six months' service instead of two years, and the cap on the compensatory award is removed. Employers must also tell workers of their right to join a trade union.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "pol-disciplinary"}, {"d": "2026-10-30", "t": "Stronger duty to prevent sexual harassment", "x": "Employers must take all reasonable steps to prevent sexual harassment of their workers, including by third parties such as customers, visiting drivers and contractors.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "pol-eo"}, {"d": "2026-10-01", "t": "Employment tribunal time limit extended to six months", "x": "The time limit for bringing most employment tribunal claims went up from three months to six months.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "pol-grievance"}, {"d": "2026-10-01", "t": "Digital waste tracking starts for waste sites", "x": "Permitted waste receiving sites in England and Wales must record the waste they receive in the new digital service (Scotland and Northern Ireland from January 2027). Waste carriers, brokers and dealers are due to follow from October 2027. Most warehouses are not receivers, but ask your waste contractor how it affects your transfer notes.", "src": "GOV.UK", "url": "https://www.gov.uk/government/news/game-changing-digital-tracking-takes-fight-to-rogue-waste-traders", "doc": "tpl-waste"}, {"d": "2026-09-23", "kind": "cons", "t": "Acas consultation on a new disciplinary and grievance Code closed", "x": "Acas proposed a revised Code with more focus on early, informal resolution. The current Code applies until a new one comes into force.", "src": "Acas", "url": "https://www.acas.org.uk/about-us/acas-consultations/code-of-practice-disciplinary-grievance-2026", "doc": "pol-disciplinary"}, {"d": "2026-08-10", "t": "BRCGS Storage and Distribution: new position statements", "x": "Updated position statements for Issue 4 apply to audits from this date, bringing the Standard into line with the latest GFSI benchmarking requirements.", "src": "BRCGS", "url": "https://www.brcgs.com/media/kwslmmqb/sd404-position-statements-for-issue-4-v8-27-04-2026-effective-10-august-2026.pdf", "doc": "fs-brcgs"}, {"d": "2026-07-01", "t": "Tachographs for vans over 2.5 tonnes on international work", "x": "Goods vehicles over 2.5 tonnes on international journeys for hire or reward must have a smart tachograph 2 fitted, and drivers' hours rules apply. Vans up to 3.5 tonnes used only in the UK are not affected.", "src": "GOV.UK (DVSA)", "url": "https://www.gov.uk/government/publications/approved-tachograph-centre-special-notice-02-26/approved-tachograph-centre-special-notice-02-26", "doc": "tr-infringements"}, {"d": "2026-07-01", "t": "Groceries Code Adjudicator moves to Defra", "x": "Sponsorship of the Groceries Code Adjudicator moved from the Department for Business and Trade to Defra, to join up its work with other food supply chain fairness rules. The Code and the Adjudicator's role are unchanged.", "src": "GOV.UK", "url": "https://www.gov.uk/government/news/supply-chain-fairness-groceries-code-adjudicator-to-move-to-defra"}, {"d": "2026-06-30", "kind": "cons", "t": "HSE consultation on RIDDOR reform closed", "x": "HSE consulted on changes to what must be reported and how. Nothing has changed yet: keep reporting under RIDDOR 2013, as the Compliance incident helper does.", "src": "HSE", "url": "https://consultations.hse.gov.uk/hse/proposals-riddor-2013/", "doc": "incident-form"}, {"d": "2026-05-15", "label": "May 2026", "kind": "bill", "t": "Commercial Payments Bill introduced", "x": "The Bill proposes a 60-day maximum on payment terms (with limited exemptions), mandatory interest on late payment at 8% above base rate, and new powers for the Small Business Commissioner. Commencement dates have not been set: check progress before changing your terms.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/commercial-payments-bill-factsheets/commercial-payments-bill-overview", "doc": "co-o2c"}, {"d": "2026-04-07", "t": "Fair Work Agency set up", "x": "A single body now enforces employment rights such as the minimum wage, holiday pay and statutory sick pay.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update"}, {"d": "2026-04-06", "t": "Sick pay from day one, and day-one family leave", "x": "Statutory Sick Pay is paid from the first day of absence and the lower earnings limit has gone. Paternity leave and unpaid parental leave became day-one rights, and the maximum collective redundancy protective award doubled.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "pol-absence"}, {"d": "2026-02-05", "t": "Higher fines for marketing rule breaches", "x": "The Data (Use and Access) Act 2025 raised the maximum fine under PECR, the rules on marketing emails, calls, texts and cookies, to £17.5 million or 4% of global turnover, in line with UK GDPR.", "src": "ICO", "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/02/statement-on-the-commencement-of-the-data-use-and-access-act-duaa", "doc": "mkt-data"}, {"d": "2026-01-22", "kind": "guide", "t": "CMA guidance on green claims across the supply chain", "x": "New CMA guidance explains when manufacturers, brands, distributors and retailers can each be responsible for misleading environmental claims. Read it with the Green Claims Code.", "src": "CMA", "url": "https://www.gov.uk/government/publications/making-green-claims-getting-it-right-across-the-supply-chain"}],APPU=[{"d": "2026-12-10", "t": "More suppliers: PPE, equipment, cleaning and food wholesalers", "x": "26 new supplier listings: PPE and workwear, warehouse and workplace equipment, cleaning and hygiene chemicals and machines, food wholesalers (including organic and health food), plus the Soil Association and the British Safety Industry Federation.", "go": "suppliers"}, {"d": "2026-12-10", "t": "Sales, marketing, branding and AI tools", "x": "24 sales, marketing and brand templates (sales plan, pipeline, discovery, site tour, proposal, sales to operations handover, brand guidelines, brand audit, LinkedIn plan, case study, marketing data checklist and more), 4 sales and marketing calculators, 17 new guides, a directory of AI tools for sales, marketing, branding, pricing, procurement and contracts, sales and marketing KPIs, and a sales and marketing health check.", "go": "documents:Sales"}, {"d": "2026-12-10", "t": "Commercial and commercial operations", "x": "31 commercial, procurement and commercial operations templates (account plans, QBRs, tenders, SLAs, rate cards, S&OP, order to cash, supplier scorecards and more), 8 new calculators (price and margin, cost to serve, customer P&L, 3PL rate card, supplier landed cost, price change, late payment interest, working capital), 15 new guides, commercial KPIs, a commercial health check and new official sources.", "go": "documents:Commercial"}, {"d": "2026-12-10", "t": "Toolbox talks, more risk assessments and new packs", "x": "52 five-minute toolbox talks with sign-off sheets, 26 more risk assessments (cold stores, loading bays, racking, battery charging, yard, multi-drop and more), a transport pack (operator licence checklist, licence check log, tachograph infringement debrief), a food safety pack (audit readiness, mock recall, allergen SOP) and an HR pack (absence, disciplinary, grievance, shift rota).", "go": "documents:New"}, {"d": "2026-12-10", "t": "Search, review dates and this page", "x": "Search everything from the Search button (or press /). Every document now shows when it was last reviewed, new ones are marked New, and this page tracks changes. Install help added.", "go": "install"}, {"d": "2026-12", "label": "December 2026", "t": "Compliance section", "x": "Phone-friendly checks with photos and sign-off, an action tracker, incident reports with a RIDDOR helper, an inspection calendar with reminders, training records and backup.", "go": "compliance"}, {"d": "2026-12", "label": "December 2026", "t": "Policies, presentations, playbooks and the labour planner", "x": "29 policy templates, three presentations, playbooks for running a site and growing accounts, and a multi-area labour planner.", "go": "documents:Policies"}, {"d": "2026-11", "label": "Launch", "t": "The Ops Hub goes live", "x": "Documents library, guides, official sources, suppliers, recruitment, calculators, warehouse map, KPI scorecard and health check.", "go": "overview"}];
+const LAW=[{"d": "2027-10-01", "label": "2027", "t": "More Employment Rights Act changes during 2027", "x": "Fire and rehire protections (March), bereavement leave including pregnancy loss and a new collective redundancy threshold (April), then flexible working changes and stronger dismissal protection for pregnant women and new mothers (October). Zero-hours reforms have no date yet. Dates can still change.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "tpl-rota"}, {"d": "2027-03-31", "t": "Simpler Recycling: micro-firms and plastic film (England)", "x": "Workplaces with fewer than 10 full-time equivalent employees must separate dry recycling and food waste from general waste. Plastic film collections are also due to start for workplaces from this date.", "src": "GOV.UK", "url": "https://www.gov.uk/guidance/simpler-recycling-workplace-recycling-in-england", "doc": "tpl-waste"}, {"d": "2027-01-01", "t": "Unfair dismissal after six months", "x": "For dismissals from this date, employees can claim ordinary unfair dismissal after six months' service instead of two years, and the cap on the compensatory award is removed. Employers must also tell workers of their right to join a trade union.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "pol-disciplinary"}, {"d": "2026-10-30", "t": "Stronger duty to prevent sexual harassment", "x": "Employers must take all reasonable steps to prevent sexual harassment of their workers, including by third parties such as customers, visiting drivers and contractors.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "pol-eo"}, {"d": "2026-10-01", "t": "Employment tribunal time limit extended to six months", "x": "The time limit for bringing most employment tribunal claims went up from three months to six months.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "pol-grievance"}, {"d": "2026-10-01", "t": "Digital waste tracking starts for waste sites", "x": "Permitted waste receiving sites in England and Wales must record the waste they receive in the new digital service (Scotland and Northern Ireland from January 2027). Waste carriers, brokers and dealers are due to follow from October 2027. Most warehouses are not receivers, but ask your waste contractor how it affects your transfer notes.", "src": "GOV.UK", "url": "https://www.gov.uk/government/news/game-changing-digital-tracking-takes-fight-to-rogue-waste-traders", "doc": "tpl-waste"}, {"d": "2026-09-23", "kind": "cons", "t": "Acas consultation on a new disciplinary and grievance Code closed", "x": "Acas proposed a revised Code with more focus on early, informal resolution. The current Code applies until a new one comes into force.", "src": "Acas", "url": "https://www.acas.org.uk/about-us/acas-consultations/code-of-practice-disciplinary-grievance-2026", "doc": "pol-disciplinary"}, {"d": "2026-08-10", "t": "BRCGS Storage and Distribution: new position statements", "x": "Updated position statements for Issue 4 apply to audits from this date, bringing the Standard into line with the latest GFSI benchmarking requirements.", "src": "BRCGS", "url": "https://www.brcgs.com/media/kwslmmqb/sd404-position-statements-for-issue-4-v8-27-04-2026-effective-10-august-2026.pdf", "doc": "fs-brcgs"}, {"d": "2026-07-01", "t": "Tachographs for vans over 2.5 tonnes on international work", "x": "Goods vehicles over 2.5 tonnes on international journeys for hire or reward must have a smart tachograph 2 fitted, and drivers' hours rules apply. Vans up to 3.5 tonnes used only in the UK are not affected.", "src": "GOV.UK (DVSA)", "url": "https://www.gov.uk/government/publications/approved-tachograph-centre-special-notice-02-26/approved-tachograph-centre-special-notice-02-26", "doc": "tr-infringements"}, {"d": "2026-07-01", "t": "Groceries Code Adjudicator moves to Defra", "x": "Sponsorship of the Groceries Code Adjudicator moved from the Department for Business and Trade to Defra, to join up its work with other food supply chain fairness rules. The Code and the Adjudicator's role are unchanged.", "src": "GOV.UK", "url": "https://www.gov.uk/government/news/supply-chain-fairness-groceries-code-adjudicator-to-move-to-defra"}, {"d": "2026-06-30", "kind": "cons", "t": "HSE consultation on RIDDOR reform closed", "x": "HSE consulted on changes to what must be reported and how. Nothing has changed yet: keep reporting under RIDDOR 2013, as the Compliance incident helper does.", "src": "HSE", "url": "https://consultations.hse.gov.uk/hse/proposals-riddor-2013/", "doc": "incident-form"}, {"d": "2026-05-15", "label": "May 2026", "kind": "bill", "t": "Commercial Payments Bill introduced", "x": "The Bill proposes a 60-day maximum on payment terms (with limited exemptions), mandatory interest on late payment at 8% above base rate, and new powers for the Small Business Commissioner. Commencement dates have not been set: check progress before changing your terms.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/commercial-payments-bill-factsheets/commercial-payments-bill-overview", "doc": "co-o2c"}, {"d": "2026-04-07", "t": "Fair Work Agency set up", "x": "A single body now enforces employment rights such as the minimum wage, holiday pay and statutory sick pay.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update"}, {"d": "2026-04-06", "t": "Sick pay from day one, and day-one family leave", "x": "Statutory Sick Pay is paid from the first day of absence and the lower earnings limit has gone. Paternity leave and unpaid parental leave became day-one rights, and the maximum collective redundancy protective award doubled.", "src": "GOV.UK", "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act/plan-to-make-work-pay-and-employment-rights-act-timeline-update", "doc": "pol-absence"}, {"d": "2026-02-05", "t": "Higher fines for marketing rule breaches", "x": "The Data (Use and Access) Act 2025 raised the maximum fine under PECR, the rules on marketing emails, calls, texts and cookies, to £17.5 million or 4% of global turnover, in line with UK GDPR.", "src": "ICO", "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/02/statement-on-the-commencement-of-the-data-use-and-access-act-duaa", "doc": "mkt-data"}, {"d": "2026-01-22", "kind": "guide", "t": "CMA guidance on green claims across the supply chain", "x": "New CMA guidance explains when manufacturers, brands, distributors and retailers can each be responsible for misleading environmental claims. Read it with the Green Claims Code.", "src": "CMA", "url": "https://www.gov.uk/government/publications/making-green-claims-getting-it-right-across-the-supply-chain"}],APPU=[{"d": "2026-12-10", "t": "Make it yours: your details on every download, charts and reports", "x": "Add your company, site, name and job title once and every Word template downloads with them filled in. Every calculator now draws a chart, the health check has a spider chart, and the health check, KPI scorecard, labour planner and calculators each make a one-page report to share or print. New look, with a front page showing this week's toolbox talk, inspections and actions due, and the next law change.", "go": "overview"}, {"d": "2026-12-10", "t": "More suppliers: PPE, equipment, cleaning and food wholesalers", "x": "26 new supplier listings: PPE and workwear, warehouse and workplace equipment, cleaning and hygiene chemicals and machines, food wholesalers (including organic and health food), plus the Soil Association and the British Safety Industry Federation.", "go": "suppliers"}, {"d": "2026-12-10", "t": "Sales, marketing, branding and AI tools", "x": "24 sales, marketing and brand templates (sales plan, pipeline, discovery, site tour, proposal, sales to operations handover, brand guidelines, brand audit, LinkedIn plan, case study, marketing data checklist and more), 4 sales and marketing calculators, 17 new guides, a directory of AI tools for sales, marketing, branding, pricing, procurement and contracts, sales and marketing KPIs, and a sales and marketing health check.", "go": "documents:Sales"}, {"d": "2026-12-10", "t": "Commercial and commercial operations", "x": "31 commercial, procurement and commercial operations templates (account plans, QBRs, tenders, SLAs, rate cards, S&OP, order to cash, supplier scorecards and more), 8 new calculators (price and margin, cost to serve, customer P&L, 3PL rate card, supplier landed cost, price change, late payment interest, working capital), 15 new guides, commercial KPIs, a commercial health check and new official sources.", "go": "documents:Commercial"}, {"d": "2026-12-10", "t": "Toolbox talks, more risk assessments and new packs", "x": "52 five-minute toolbox talks with sign-off sheets, 26 more risk assessments (cold stores, loading bays, racking, battery charging, yard, multi-drop and more), a transport pack (operator licence checklist, licence check log, tachograph infringement debrief), a food safety pack (audit readiness, mock recall, allergen SOP) and an HR pack (absence, disciplinary, grievance, shift rota).", "go": "documents:New"}, {"d": "2026-12-10", "t": "Search, review dates and this page", "x": "Search everything from the Search button (or press /). Every document now shows when it was last reviewed, new ones are marked New, and this page tracks changes. Install help added.", "go": "install"}, {"d": "2026-12", "label": "December 2026", "t": "Compliance section", "x": "Phone-friendly checks with photos and sign-off, an action tracker, incident reports with a RIDDOR helper, an inspection calendar with reminders, training records and backup.", "go": "compliance"}, {"d": "2026-12", "label": "December 2026", "t": "Policies, presentations, playbooks and the labour planner", "x": "29 policy templates, three presentations, playbooks for running a site and growing accounts, and a multi-area labour planner.", "go": "documents:Policies"}, {"d": "2026-11", "label": "Launch", "t": "The Ops Hub goes live", "x": "Documents library, guides, official sources, suppliers, recruitment, calculators, warehouse map, KPI scorecard and health check.", "go": "overview"}];
 let after=null;
 const goV=(v,fn)=>{if(location.hash==='#'+v){route();fn&&fn()}else{after=fn||null;location.hash='#'+v}};
 const today=new Date().toISOString().slice(0,10);
@@ -1277,7 +1708,7 @@ document.addEventListener('click',e=>{const g=e.target.closest('[data-ugo]');if(
 
 /* ---------- Site-wide search ---------- */
 let SKIND='All';
-const VIEWX=[['Warehouse map','Draw your layout and see travel, slotting and flow savings','map','warehouse map layout drawing travel distance slotting flow'],['KPI scorecard','Targets and actuals with red, amber and green status','kpis','kpi scorecard targets measures rag'],['Health check','Score 20 statements and get an action list','healthcheck','operations health check audit score maturity'],['Recruitment','Job descriptions, interview packs, hiring channels and employer rules','recruitment','recruitment hiring jobs agency interview right to work'],["What's changed",'Law changes and Ops Hub updates','updates',"what's new changes law updates employment rights tachograph recycling"],['Use on your phone or computer','Add to home screen or install as an app','install','install app phone mobile home screen desktop offline backup'],['Compliance backup','Download or restore your saved records','compliance','backup restore export data move device']];
+const VIEWX=[['Warehouse map','Draw your layout and see travel, slotting and flow savings','map','warehouse map layout drawing travel distance slotting flow'],['KPI scorecard','Targets and actuals with red, amber and green status','kpis','kpi scorecard targets measures rag'],['Health check','Score 28 statements and get an action list and report','healthcheck','operations health check audit score maturity report spider chart'],['Make it yours','Add your company, site and name so downloads and reports come back filled in','overview','profile my details company site name personalise personalize header logo'],['Reports to share','Download a one-page report with charts from the health check, KPI scorecard, labour planner or any calculator','kpis','report reports share boss board pdf print chart summary'],['Recruitment','Job descriptions, interview packs, hiring channels and employer rules','recruitment','recruitment hiring jobs agency interview right to work'],["What's changed",'Law changes and Ops Hub updates','updates',"what's new changes law updates employment rights tachograph recycling"],['Use on your phone or computer','Add to home screen or install as an app','install','install app phone mobile home screen desktop offline backup'],['Compliance backup','Download or restore your saved records','compliance','backup restore export data move device']];
 const sIndex=()=>{const r=[];
   for(const d of DOCS)r.push({k:'Documents',t:d.title,s:d.cat+' · '+d.type,x:(d.title+' '+d.summary+' '+d.cat+' '+d.type+' '+JSON.stringify(d.blocks)).toLowerCase(),go:()=>openDoc(d.id)});
   for(const g of G)r.push({k:'Guides',t:g[1],s:g[0],x:(g[0]+' '+g[1]+' '+g[2]+' '+g[3].join(' ')).toLowerCase(),go:()=>goV('guides',()=>{kq=g[1];$('#ksearch').value=g[1];drawK()})});
@@ -1315,7 +1746,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#smodal').classL
 const VIEWS=['overview','documents','guides','links','suppliers','recruitment','tools','compliance','map','kpis','healthcheck','updates','install'];
 const route=()=>{let v=location.hash.slice(1);if(!VIEWS.includes(v))v='overview';for(const x of VIEWS)$('#v-'+x).classList.toggle('on',x===v);
   for(const a of document.querySelectorAll('#tabs a')){if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
-  if(v==='tools')drawT();if(v==='compliance')cpDraw();closeDoc()};
+  if(v==='tools')drawT();if(v==='compliance')cpDraw();if(v==='overview'){drawWeek();hello()}closeDoc()};
 window.addEventListener('hashchange',()=>{route();window.scrollTo(0,0);if(after){const f=after;after=null;f()}});
 route();drawU();window.__u=drawU;
 }
