@@ -1231,5 +1231,77 @@
   "upd": "",
   "url": "https://www.find-tender.service.gov.uk/",
   "note": "Central platform to find and bid for UK public sector contracts. Free to register and search."
+ },
+ {
+  "cat": "Sales & marketing",
+  "title": "Business-to-business marketing",
+  "src": "ICO",
+  "type": "Guidance",
+  "upd": "",
+  "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/",
+  "note": "How PECR and UK GDPR apply to marketing calls, emails and texts to companies, sole traders and partnerships."
+ },
+ {
+  "cat": "Sales & marketing",
+  "title": "Electronic mail marketing (Guide to PECR)",
+  "src": "ICO",
+  "type": "Guidance",
+  "upd": "",
+  "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/",
+  "note": "Consent, the soft opt-in and what every marketing email must include."
+ },
+ {
+  "cat": "Sales & marketing",
+  "title": "Commencement of the Data (Use and Access) Act",
+  "src": "ICO",
+  "type": "News",
+  "upd": "2026",
+  "url": "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/02/statement-on-the-commencement-of-the-data-use-and-access-act-duaa",
+  "note": "From 5 February 2026, PECR fines of up to £17.5 million or 4% of global turnover."
+ },
+ {
+  "cat": "Sales & marketing",
+  "title": "Fake reviews guidance",
+  "src": "CMA",
+  "type": "Guidance",
+  "upd": "2025",
+  "url": "https://www.gov.uk/government/publications/fake-reviews",
+  "note": "How businesses must handle consumer reviews under the DMCC Act 2024."
+ },
+ {
+  "cat": "Sales & marketing",
+  "title": "Green Claims Code: making environmental claims",
+  "src": "CMA",
+  "type": "Code of practice",
+  "upd": "",
+  "url": "https://www.gov.uk/government/publications/green-claims-code-making-environmental-claims/environmental-claims-on-goods-and-services",
+  "note": "Six principles for environmental claims that do not mislead."
+ },
+ {
+  "cat": "Sales & marketing",
+  "title": "Making green claims: getting it right across the supply chain",
+  "src": "CMA",
+  "type": "Guidance",
+  "upd": "2026",
+  "url": "https://www.gov.uk/government/publications/making-green-claims-getting-it-right-across-the-supply-chain",
+  "note": "Who is responsible for green claims at each step of the supply chain."
+ },
+ {
+  "cat": "Sales & marketing",
+  "title": "Register a trade mark",
+  "src": "GOV.UK",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/how-to-register-a-trade-mark",
+  "note": "Search, apply and pay to register a UK trade mark with the Intellectual Property Office."
+ },
+ {
+  "cat": "Sales & marketing",
+  "title": "Advertising Standards Authority",
+  "src": "ASA",
+  "type": "Agency",
+  "upd": "",
+  "url": "https://www.asa.org.uk/",
+  "note": "The UK advertising codes, rulings and advice on making claims in ads and marketing."
  }
 ]

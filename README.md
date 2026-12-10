@@ -2,9 +2,10 @@
 
 A free operations toolkit for warehouse, transport and cold chain teams. It includes:
 
-- 200+ editable Word and PowerPoint templates: risk assessments, toolbox talks, policies, SOPs, checklists, food safety, transport and HR packs, commercial, procurement and commercial operations templates, and presentations
+- 220+ editable Word and PowerPoint templates: risk assessments, toolbox talks, policies, SOPs, checklists, food safety, transport and HR packs, commercial, procurement, sales, marketing and brand templates, and presentations
 - Compliance checks with photos, an action tracker, incident reports with a RIDDOR helper, an inspection calendar and training records
-- 16 calculators (labour planning, operations, pricing and margin, cost to serve, customer P&L, 3PL rate card, supplier landed cost, working capital), a warehouse layout mapper, a KPI scorecard and a health check
+- 20 calculators (labour planning, operations, pricing and margin, cost to serve, customer P&L, 3PL rate card, supplier landed cost, working capital, pipeline forecast, sales activity, campaign return, customer lifetime value), a warehouse layout mapper, a KPI scorecard and a health check
+- A directory of AI tools for sales, marketing, branding, pricing, procurement and contracts
 - Guides, official UK sources, suppliers, recruitment help, site-wide search, and a dated "What's changed" page
 
 ## What's in this repository

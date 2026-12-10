@@ -1,1 +1,546 @@
-[{"cat":"Forklifts and MHE","name":"Toyota Material Handling UK","url":"https://www.toyota-forklifts.co.uk","note":"Toyota counterbalance and BT warehouse trucks; sales, rental, service, training"},{"cat":"Forklifts and MHE","name":"Linde Material Handling UK","url":"https://www.linde-mh.co.uk/en_uk/","note":"Forklifts and warehouse trucks; national service network and hire"},{"cat":"Forklifts and MHE","name":"Jungheinrich UK","url":"https://jungheinrich.co.uk","note":"Warehouse trucks, VNA, rental and warehouse planning"},{"cat":"Forklifts and MHE","name":"STILL UK","url":"https://still.co.uk","note":"Forklifts and intralogistics, supplied through UK distributors"},{"cat":"Forklifts and MHE","name":"Crown Lift Trucks UK","url":"https://crown.com/en-uk","note":"Forklifts, reach and VNA trucks; new, used and rental"},{"cat":"Forklifts and MHE","name":"Yale Materials Handling","url":"https://www.yale.com/en-gb/emea/why-yale/","note":"Lift trucks and warehouse equipment"},{"cat":"Racking and storage","name":"SEMA (Storage Equipment Manufacturers' Association)","url":"https://www.sema.org.uk","note":"UK trade body: find audited racking suppliers, installers and SARI rack inspectors"},{"cat":"Racking and storage","name":"Dexion","url":"https://dexion.co.uk","note":"Pallet racking, shelving and mezzanines"},{"cat":"Warehouse software (WMS)","name":"Mintsoft","url":"https://www.mintsoft.com","note":"Cloud WMS and order management for 3PLs and ecommerce"},{"cat":"Warehouse software (WMS)","name":"Descartes Peoplevox","url":"https://www.peoplevox.com","note":"WMS built for ecommerce and direct-to-consumer brands"},{"cat":"Warehouse software (WMS)","name":"Indigo WMS (Aptean)","url":"https://www.aptean.com/en-GB/solutions/wms/products/indigo-wms","note":"WMS for manufacturers, wholesalers, distributors and 3PLs"},{"cat":"Fleet, telematics and routing","name":"Microlise","url":"https://www.microlise.com","note":"UK telematics, planning, tachograph analysis and vehicle cameras"},{"cat":"Fleet, telematics and routing","name":"Webfleet","url":"https://www.webfleet.com/en_gb/webfleet/products/webfleet","note":"Fleet management, route planning and tachograph integration"},{"cat":"Fleet, telematics and routing","name":"Descartes","url":"https://www.descartes.com","note":"Route planning, dispatch, tracking and fleet performance"},{"cat":"Pallet networks","name":"Pall-Ex","url":"https://pallex.co.uk","note":"UK pallet delivery network"},{"cat":"Pallet networks","name":"Palletforce","url":"https://palletforce.com","note":"UK pallet network covering every UK postcode, plus Europe"},{"cat":"Pallet networks","name":"Palletline","url":"https://www.palletline.co.uk","note":"Member-owned palletised freight network"},{"cat":"Pallet networks","name":"The Pallet Network (TPN)","url":"https://www.thepalletnetworkltd.co.uk","note":"UK and Ireland palletised freight network"},{"cat":"Pallet pooling","name":"CHEP","url":"https://www.chep.com","note":"Pooled pallets and containers"},{"cat":"Pallet pooling","name":"IPP","url":"https://www.ipp-pooling.com/en/","note":"Pooled pallets and boxes on a pay-per-use basis"},{"cat":"Packaging","name":"RAJAPACK","url":"https://www.rajapack.co.uk","note":"Packaging and pallet wrap, next-day delivery"},{"cat":"Packaging","name":"Macfarlane Packaging","url":"https://macfarlanepackaging.com","note":"Protective packaging distributor with regional stock-holding"},{"cat":"Temperature monitoring","name":"Testo UK","url":"https://www.testo.com/en-UK/glossary/food-cold-chain","note":"Probes, data loggers and cold chain monitoring"},{"cat":"Training and accreditation","name":"RTITB","url":"https://www.rtitb.co.uk","note":"Accrediting body for lift truck training and Driver CPC"},{"cat":"Training and accreditation","name":"AITT","url":"https://www.aitt.co.uk","note":"Accrediting body for workplace transport training"},{"cat":"Training and accreditation","name":"HSE: lift truck training accreditation","url":"https://www.hse.gov.uk/workplacetransport/lift-trucks/accreditation.htm","note":"How accredited training works and who the accrediting bodies are"},{"cat":"Industry bodies","name":"Cold Chain Federation","url":"https://www.coldchainfederation.org.uk","note":"Temperature-controlled storage and distribution trade body"},{"cat":"Industry bodies","name":"Logistics UK","url":"https://logistics.org.uk/","note":"Trade body for logistics; member services and guidance"},{"cat":"Industry bodies","name":"Road Haulage Association","url":"https://www.rha.uk.net/","note":"Trade body for road haulage"},{"cat":"Industry bodies","name":"UK Warehousing Association","url":"https://www.ukwa.org.uk/","note":"Trade body for warehousing; member directory"},{"cat":"Industry bodies","name":"CILT (UK)","url":"https://ciltuk.org.uk/","note":"Professional body for logistics and transport"},{"cat":"Recruitment agencies","name":"Loom Talent","url":"https://loomtalent.com","note":"Logistics, supply chain and operations management recruiter (Nottingham based): warehouse, transport and operations manager to director roles.","rec":true},{"cat":"Recruitment agencies","name":"SJS Recruitment","url":"https://www.sjsrecruitment.co.uk","note":"Permanent, interim and executive recruitment in manufacturing, engineering, supply chain and operations.","rec":true},{"cat":"Recruitment agencies","name":"D R Newitt","url":"https://drnewitt.com/","note":"Specialist recruitment for food, FMCG and supply chain, from Manchester and Edinburgh offices.","rec":true},{"cat":"Recruitment agencies","name":"Driver Hire","url":"https://www.driverhire.co.uk/looking-for-staff/","note":"Drivers and logistics staff, temporary and permanent"},{"cat":"Recruitment agencies","name":"Staffline","url":"https://www.staffline.co.uk/employers/sector-expertise/logistics-recruitment","note":"Distribution and logistics staffing, including on-site teams"},{"cat":"Recruitment agencies","name":"Hays logistics and supply chain","url":"https://www.hays.co.uk/jobs/logistics-supply-chain","note":"Logistics and supply chain recruitment"},{"cat":"Packaging","name":"Go2products","url":"https://go2products.co.uk","note":"Self-adhesive labels, plain and printed (flexo and digital), and bespoke packaging. Suffolk.","rec":true},{"cat":"Packaging","name":"GSH Group","url":"","note":"Packaging machinery, consumables and servicing for fresh produce and food processing. Whittlesey, Peterborough. Tel 01733 202088.","rec":true},{"cat":"Fleet, telematics and routing","name":"Podfather","url":"https://thepodfather.com","note":"Electronic proof of delivery (ePOD), route planning and optimisation, driver app, customer ETA notifications. Edinburgh.","rec":true},{"cat":"Fleet, telematics and routing","name":"SolBox","url":"https://www.capterra.co.uk/software/1014350/solbox","note":"Route and load optimisation, driver prestart checks, digital manifests and proof of delivery, live customer ETAs; built for wholesale distribution. Link goes to its software profile.","rec":true},{"cat":"Vehicle servicing and MOT","name":"Autocity, Northolt","url":"","note":"Independent garage and Bosch Service Centre: servicing, repairs and MOTs for cars and vans (classes 4, 5 and 7). Unit A, Belvue House, Belvue Road, Northolt. Tel 020 8839 9999.","rec":true},{"cat":"Training and accreditation","name":"RAW Transport Compliance Specialists","url":"https://raw-tcs.co.uk","note":"Transport compliance support and training courses for HGV and PCV operators.","rec":true},{"cat":"Insurance","name":"Westlee Services","url":"https://westleeservices.co.uk","note":"Independent commercial insurance broker: motor fleet, cargo/marine, public and employers’ liability, property, trade credit, cyber, D&O and more. Hornchurch.","rec":true}]
+[
+ {
+  "cat": "Forklifts and MHE",
+  "name": "Toyota Material Handling UK",
+  "url": "https://www.toyota-forklifts.co.uk",
+  "note": "Toyota counterbalance and BT warehouse trucks; sales, rental, service, training"
+ },
+ {
+  "cat": "Forklifts and MHE",
+  "name": "Linde Material Handling UK",
+  "url": "https://www.linde-mh.co.uk/en_uk/",
+  "note": "Forklifts and warehouse trucks; national service network and hire"
+ },
+ {
+  "cat": "Forklifts and MHE",
+  "name": "Jungheinrich UK",
+  "url": "https://jungheinrich.co.uk",
+  "note": "Warehouse trucks, VNA, rental and warehouse planning"
+ },
+ {
+  "cat": "Forklifts and MHE",
+  "name": "STILL UK",
+  "url": "https://still.co.uk",
+  "note": "Forklifts and intralogistics, supplied through UK distributors"
+ },
+ {
+  "cat": "Forklifts and MHE",
+  "name": "Crown Lift Trucks UK",
+  "url": "https://crown.com/en-uk",
+  "note": "Forklifts, reach and VNA trucks; new, used and rental"
+ },
+ {
+  "cat": "Forklifts and MHE",
+  "name": "Yale Materials Handling",
+  "url": "https://www.yale.com/en-gb/emea/why-yale/",
+  "note": "Lift trucks and warehouse equipment"
+ },
+ {
+  "cat": "Racking and storage",
+  "name": "SEMA (Storage Equipment Manufacturers' Association)",
+  "url": "https://www.sema.org.uk",
+  "note": "UK trade body: find audited racking suppliers, installers and SARI rack inspectors"
+ },
+ {
+  "cat": "Racking and storage",
+  "name": "Dexion",
+  "url": "https://dexion.co.uk",
+  "note": "Pallet racking, shelving and mezzanines"
+ },
+ {
+  "cat": "Warehouse software (WMS)",
+  "name": "Mintsoft",
+  "url": "https://www.mintsoft.com",
+  "note": "Cloud WMS and order management for 3PLs and ecommerce"
+ },
+ {
+  "cat": "Warehouse software (WMS)",
+  "name": "Descartes Peoplevox",
+  "url": "https://www.peoplevox.com",
+  "note": "WMS built for ecommerce and direct-to-consumer brands"
+ },
+ {
+  "cat": "Warehouse software (WMS)",
+  "name": "Indigo WMS (Aptean)",
+  "url": "https://www.aptean.com/en-GB/solutions/wms/products/indigo-wms",
+  "note": "WMS for manufacturers, wholesalers, distributors and 3PLs"
+ },
+ {
+  "cat": "Fleet, telematics and routing",
+  "name": "Microlise",
+  "url": "https://www.microlise.com",
+  "note": "UK telematics, planning, tachograph analysis and vehicle cameras"
+ },
+ {
+  "cat": "Fleet, telematics and routing",
+  "name": "Webfleet",
+  "url": "https://www.webfleet.com/en_gb/webfleet/products/webfleet",
+  "note": "Fleet management, route planning and tachograph integration"
+ },
+ {
+  "cat": "Fleet, telematics and routing",
+  "name": "Descartes",
+  "url": "https://www.descartes.com",
+  "note": "Route planning, dispatch, tracking and fleet performance"
+ },
+ {
+  "cat": "Pallet networks",
+  "name": "Pall-Ex",
+  "url": "https://pallex.co.uk",
+  "note": "UK pallet delivery network"
+ },
+ {
+  "cat": "Pallet networks",
+  "name": "Palletforce",
+  "url": "https://palletforce.com",
+  "note": "UK pallet network covering every UK postcode, plus Europe"
+ },
+ {
+  "cat": "Pallet networks",
+  "name": "Palletline",
+  "url": "https://www.palletline.co.uk",
+  "note": "Member-owned palletised freight network"
+ },
+ {
+  "cat": "Pallet networks",
+  "name": "The Pallet Network (TPN)",
+  "url": "https://www.thepalletnetworkltd.co.uk",
+  "note": "UK and Ireland palletised freight network"
+ },
+ {
+  "cat": "Pallet pooling",
+  "name": "CHEP",
+  "url": "https://www.chep.com",
+  "note": "Pooled pallets and containers"
+ },
+ {
+  "cat": "Pallet pooling",
+  "name": "IPP",
+  "url": "https://www.ipp-pooling.com/en/",
+  "note": "Pooled pallets and boxes on a pay-per-use basis"
+ },
+ {
+  "cat": "Packaging",
+  "name": "RAJAPACK",
+  "url": "https://www.rajapack.co.uk",
+  "note": "Packaging and pallet wrap, next-day delivery"
+ },
+ {
+  "cat": "Packaging",
+  "name": "Macfarlane Packaging",
+  "url": "https://macfarlanepackaging.com",
+  "note": "Protective packaging distributor with regional stock-holding"
+ },
+ {
+  "cat": "Temperature monitoring",
+  "name": "Testo UK",
+  "url": "https://www.testo.com/en-UK/glossary/food-cold-chain",
+  "note": "Probes, data loggers and cold chain monitoring"
+ },
+ {
+  "cat": "Training and accreditation",
+  "name": "RTITB",
+  "url": "https://www.rtitb.co.uk",
+  "note": "Accrediting body for lift truck training and Driver CPC"
+ },
+ {
+  "cat": "Training and accreditation",
+  "name": "AITT",
+  "url": "https://www.aitt.co.uk",
+  "note": "Accrediting body for workplace transport training"
+ },
+ {
+  "cat": "Training and accreditation",
+  "name": "HSE: lift truck training accreditation",
+  "url": "https://www.hse.gov.uk/workplacetransport/lift-trucks/accreditation.htm",
+  "note": "How accredited training works and who the accrediting bodies are"
+ },
+ {
+  "cat": "Industry bodies",
+  "name": "Cold Chain Federation",
+  "url": "https://www.coldchainfederation.org.uk",
+  "note": "Temperature-controlled storage and distribution trade body"
+ },
+ {
+  "cat": "Industry bodies",
+  "name": "Logistics UK",
+  "url": "https://logistics.org.uk/",
+  "note": "Trade body for logistics; member services and guidance"
+ },
+ {
+  "cat": "Industry bodies",
+  "name": "Road Haulage Association",
+  "url": "https://www.rha.uk.net/",
+  "note": "Trade body for road haulage"
+ },
+ {
+  "cat": "Industry bodies",
+  "name": "UK Warehousing Association",
+  "url": "https://www.ukwa.org.uk/",
+  "note": "Trade body for warehousing; member directory"
+ },
+ {
+  "cat": "Industry bodies",
+  "name": "CILT (UK)",
+  "url": "https://ciltuk.org.uk/",
+  "note": "Professional body for logistics and transport"
+ },
+ {
+  "cat": "Recruitment agencies",
+  "name": "Loom Talent",
+  "url": "https://loomtalent.com",
+  "note": "Logistics, supply chain and operations management recruiter (Nottingham based): warehouse, transport and operations manager to director roles.",
+  "rec": true
+ },
+ {
+  "cat": "Recruitment agencies",
+  "name": "SJS Recruitment",
+  "url": "https://www.sjsrecruitment.co.uk",
+  "note": "Permanent, interim and executive recruitment in manufacturing, engineering, supply chain and operations.",
+  "rec": true
+ },
+ {
+  "cat": "Recruitment agencies",
+  "name": "D R Newitt",
+  "url": "https://drnewitt.com/",
+  "note": "Specialist recruitment for food, FMCG and supply chain, from Manchester and Edinburgh offices.",
+  "rec": true
+ },
+ {
+  "cat": "Recruitment agencies",
+  "name": "Driver Hire",
+  "url": "https://www.driverhire.co.uk/looking-for-staff/",
+  "note": "Drivers and logistics staff, temporary and permanent"
+ },
+ {
+  "cat": "Recruitment agencies",
+  "name": "Staffline",
+  "url": "https://www.staffline.co.uk/employers/sector-expertise/logistics-recruitment",
+  "note": "Distribution and logistics staffing, including on-site teams"
+ },
+ {
+  "cat": "Recruitment agencies",
+  "name": "Hays logistics and supply chain",
+  "url": "https://www.hays.co.uk/jobs/logistics-supply-chain",
+  "note": "Logistics and supply chain recruitment"
+ },
+ {
+  "cat": "Packaging",
+  "name": "Go2products",
+  "url": "https://go2products.co.uk",
+  "note": "Self-adhesive labels, plain and printed (flexo and digital), and bespoke packaging. Suffolk.",
+  "rec": true
+ },
+ {
+  "cat": "Packaging",
+  "name": "GSH Group",
+  "url": "",
+  "note": "Packaging machinery, consumables and servicing for fresh produce and food processing. Whittlesey, Peterborough. Tel 01733 202088.",
+  "rec": true
+ },
+ {
+  "cat": "Fleet, telematics and routing",
+  "name": "Podfather",
+  "url": "https://thepodfather.com",
+  "note": "Electronic proof of delivery (ePOD), route planning and optimisation, driver app, customer ETA notifications. Edinburgh.",
+  "rec": true
+ },
+ {
+  "cat": "Fleet, telematics and routing",
+  "name": "SolBox",
+  "url": "https://www.capterra.co.uk/software/1014350/solbox",
+  "note": "Route and load optimisation, driver prestart checks, digital manifests and proof of delivery, live customer ETAs; built for wholesale distribution. Link goes to its software profile.",
+  "rec": true
+ },
+ {
+  "cat": "Vehicle servicing and MOT",
+  "name": "Autocity, Northolt",
+  "url": "",
+  "note": "Independent garage and Bosch Service Centre: servicing, repairs and MOTs for cars and vans (classes 4, 5 and 7). Unit A, Belvue House, Belvue Road, Northolt. Tel 020 8839 9999.",
+  "rec": true
+ },
+ {
+  "cat": "Training and accreditation",
+  "name": "RAW Transport Compliance Specialists",
+  "url": "https://raw-tcs.co.uk",
+  "note": "Transport compliance support and training courses for HGV and PCV operators.",
+  "rec": true
+ },
+ {
+  "cat": "Insurance",
+  "name": "Westlee Services",
+  "url": "https://westleeservices.co.uk",
+  "note": "Independent commercial insurance broker: motor fleet, cargo/marine, public and employers’ liability, property, trade credit, cyber, D&O and more. Hornchurch.",
+  "rec": true
+ },
+ {
+  "cat": "AI tools: general assistants",
+  "name": "ChatGPT",
+  "url": "https://chatgpt.com",
+  "note": "OpenAI assistant for drafting, summarising, research and spreadsheet analysis."
+ },
+ {
+  "cat": "AI tools: general assistants",
+  "name": "Claude",
+  "url": "https://claude.ai",
+  "note": "Anthropic assistant for long documents, writing, analysis and coding."
+ },
+ {
+  "cat": "AI tools: general assistants",
+  "name": "Gemini",
+  "url": "https://gemini.google.com",
+  "note": "Google assistant that works with Gmail, Docs and Sheets."
+ },
+ {
+  "cat": "AI tools: general assistants",
+  "name": "Microsoft 365 Copilot",
+  "url": "https://www.microsoft.com/microsoft-365/copilot",
+  "note": "AI inside Outlook, Word, Excel and Teams."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "HubSpot Sales Hub (Breeze AI)",
+  "url": "https://www.hubspot.com",
+  "note": "CRM with AI prospecting, email drafting and meeting recaps; free CRM to start."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "Salesforce Agentforce",
+  "url": "https://www.salesforce.com",
+  "note": "AI agents inside the Salesforce CRM."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "Pipedrive",
+  "url": "https://www.pipedrive.com",
+  "note": "Simple sales CRM with an AI sales assistant."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "Apollo.io",
+  "url": "https://www.apollo.io",
+  "note": "B2B contact data, prospecting and email sequences."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "Cognism",
+  "url": "https://www.cognism.com",
+  "note": "B2B contact data with a UK and Europe focus."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "ZoomInfo",
+  "url": "https://www.zoominfo.com",
+  "note": "B2B data and account intelligence."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "Gong",
+  "url": "https://www.gong.io",
+  "note": "Call recording and analysis, coaching and deal risk alerts."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "Fathom",
+  "url": "https://fathom.video",
+  "note": "AI meeting notes and summaries."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "Outreach",
+  "url": "https://www.outreach.io",
+  "note": "Sales engagement: sequences, calls and AI assistance."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "Salesloft",
+  "url": "https://www.salesloft.com",
+  "note": "Sales engagement and cadence management."
+ },
+ {
+  "cat": "AI tools: sales",
+  "name": "Lavender",
+  "url": "https://www.lavender.ai",
+  "note": "Coaching to write better sales emails."
+ },
+ {
+  "cat": "AI tools: marketing",
+  "name": "Canva (Magic Studio)",
+  "url": "https://www.canva.com",
+  "note": "Design for social posts, brochures and presentations with AI help; free plan."
+ },
+ {
+  "cat": "AI tools: marketing",
+  "name": "Adobe Express and Firefly",
+  "url": "https://www.adobe.com/express/",
+  "note": "Marketing graphics and AI image generation."
+ },
+ {
+  "cat": "AI tools: marketing",
+  "name": "Mailchimp",
+  "url": "https://mailchimp.com",
+  "note": "Email marketing with AI writing help."
+ },
+ {
+  "cat": "AI tools: marketing",
+  "name": "Brevo",
+  "url": "https://www.brevo.com",
+  "note": "Email, SMS and CRM for smaller businesses."
+ },
+ {
+  "cat": "AI tools: marketing",
+  "name": "Semrush",
+  "url": "https://www.semrush.com",
+  "note": "SEO research, competitor and content tools."
+ },
+ {
+  "cat": "AI tools: marketing",
+  "name": "Surfer",
+  "url": "https://surferseo.com",
+  "note": "Content optimisation for search."
+ },
+ {
+  "cat": "AI tools: marketing",
+  "name": "Jasper",
+  "url": "https://www.jasper.ai",
+  "note": "Marketing copy in your brand voice."
+ },
+ {
+  "cat": "AI tools: marketing",
+  "name": "Buffer",
+  "url": "https://buffer.com",
+  "note": "Social media scheduling with an AI assistant."
+ },
+ {
+  "cat": "AI tools: marketing",
+  "name": "Zapier",
+  "url": "https://zapier.com",
+  "note": "Connect apps and automate marketing and sales workflows."
+ },
+ {
+  "cat": "AI tools: branding and design",
+  "name": "Looka",
+  "url": "https://looka.com",
+  "note": "AI logo packages and brand kits for small businesses."
+ },
+ {
+  "cat": "AI tools: branding and design",
+  "name": "Design.com",
+  "url": "https://www.design.com",
+  "note": "AI logo maker and brand kit tools."
+ },
+ {
+  "cat": "AI tools: branding and design",
+  "name": "Tailor Brands",
+  "url": "https://www.tailorbrands.com",
+  "note": "AI logo and brand identity with business tools."
+ },
+ {
+  "cat": "AI tools: branding and design",
+  "name": "Brandmark",
+  "url": "https://brandmark.io",
+  "note": "AI logo and brand identity generator."
+ },
+ {
+  "cat": "AI tools: branding and design",
+  "name": "Figma",
+  "url": "https://www.figma.com",
+  "note": "Design and collaboration with AI features."
+ },
+ {
+  "cat": "AI tools: branding and design",
+  "name": "Midjourney",
+  "url": "https://www.midjourney.com",
+  "note": "AI concept images; check ownership terms before using commercially."
+ },
+ {
+  "cat": "AI tools: branding and design",
+  "name": "Ideogram",
+  "url": "https://ideogram.ai",
+  "note": "AI images with readable text, useful for concepts."
+ },
+ {
+  "cat": "AI tools: pricing and planning",
+  "name": "Pricefx",
+  "url": "https://www.pricefx.com",
+  "note": "B2B price management and optimisation."
+ },
+ {
+  "cat": "AI tools: pricing and planning",
+  "name": "Vendavo",
+  "url": "https://www.vendavo.com",
+  "note": "B2B pricing, margin analytics and an AI pricing assistant."
+ },
+ {
+  "cat": "AI tools: pricing and planning",
+  "name": "Zilliant",
+  "url": "https://zilliant.com",
+  "note": "Price and deal guidance for manufacturers and distributors."
+ },
+ {
+  "cat": "AI tools: pricing and planning",
+  "name": "RELEX",
+  "url": "https://www.relexsolutions.com",
+  "note": "Demand forecasting, replenishment and pricing for retail and wholesale."
+ },
+ {
+  "cat": "AI tools: procurement",
+  "name": "Coupa",
+  "url": "https://www.coupa.com",
+  "note": "Source-to-pay suite with AI agents."
+ },
+ {
+  "cat": "AI tools: procurement",
+  "name": "Zip",
+  "url": "https://ziphq.com",
+  "note": "Purchase request intake, approvals and procurement orchestration."
+ },
+ {
+  "cat": "AI tools: procurement",
+  "name": "Levelpath",
+  "url": "https://www.levelpath.com",
+  "note": "AI-native procurement: intake, sourcing, suppliers and contracts."
+ },
+ {
+  "cat": "AI tools: procurement",
+  "name": "Keelvar",
+  "url": "https://www.keelvar.com",
+  "note": "Sourcing optimisation, including freight and transport tenders."
+ },
+ {
+  "cat": "AI tools: procurement",
+  "name": "Fairmarkit",
+  "url": "https://www.fairmarkit.com",
+  "note": "AI-assisted sourcing events."
+ },
+ {
+  "cat": "AI tools: procurement",
+  "name": "Pactum",
+  "url": "https://pactum.com",
+  "note": "Automated negotiation with suppliers."
+ },
+ {
+  "cat": "AI tools: procurement",
+  "name": "Sievo",
+  "url": "https://sievo.com",
+  "note": "Spend analytics and savings tracking."
+ },
+ {
+  "cat": "AI tools: contracts",
+  "name": "Juro",
+  "url": "https://juro.com",
+  "note": "Contract creation, AI review, approvals and e-signature."
+ },
+ {
+  "cat": "AI tools: contracts",
+  "name": "Luminance",
+  "url": "https://www.luminance.com",
+  "note": "AI contract review across a contract portfolio."
+ },
+ {
+  "cat": "AI tools: contracts",
+  "name": "Spellbook",
+  "url": "https://www.spellbook.com",
+  "note": "AI contract drafting and review inside Microsoft Word."
+ }
+]
