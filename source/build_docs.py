@@ -7,8 +7,9 @@ from policies2_content import Q as _Q2
 from ra2_content import R as _R2
 from tt_content import T as _TT
 from packs_content import K as _PK
-NEW = set(d['id'] for d in _R2 + _TT + _PK)
-DOCS = DOCS + _R2 + _POL + _Q2 + _PK + _PB + _TT
+from commercial_content import C as _CM
+NEW = set(d['id'] for d in _R2 + _TT + _PK + _CM)
+DOCS = DOCS + _R2 + _POL + _Q2 + _PK + _CM + _PB + _TT
 from docx import Document
 from docx.shared import Pt, RGBColor, Cm
 from docx.enum.section import WD_ORIENT

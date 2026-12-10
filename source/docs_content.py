@@ -473,7 +473,7 @@ DOCS.append(dict(id="absence-rtw", cat="People & planning", type="Form", title="
   ("note", "Keep it supportive and consistent with your absence policy. See Acas guidance on managing sickness absence.")]))
 
 # ---------------- LEADERSHIP & COMMERCIAL ----------------
-DOCS.append(dict(id="first-90", cat="Leadership & commercial", type="Playbook", title="First 90 days plan for a new operations leader",
+DOCS.append(dict(id="first-90", cat="Leadership", type="Playbook", title="First 90 days plan for a new operations leader",
   summary="Listen, diagnose, then act: what to do in days 1-30, 31-60 and 61-90, and what good looks like at day 90.",
   blocks=[
   ("p", "Core message: listen first, diagnose properly, then act. No reorganisation before day 60 unless safety demands it."),
@@ -487,7 +487,7 @@ DOCS.append(dict(id="first-90", cat="Leadership & commercial", type="Playbook", 
   ("ul", ["Is the role clear, with the authority to deliver it?", "Does the person have the skills, tools and information?", "Is the issue the same across several people (structure) or one (person)?",
           "Has performance been set out clearly and supported?", "Act early and fairly when performance slips: clear expectations, support, a dated review, then a decision."])]))
 
-DOCS.append(dict(id="op-rhythm", cat="Leadership & commercial", type="Playbook", title="Operating rhythm and KPI scorecard",
+DOCS.append(dict(id="op-rhythm", cat="Leadership", type="Playbook", title="Operating rhythm and KPI scorecard",
   summary="Daily, weekly and monthly meetings with inputs, attendees and the KPIs each one owns.",
   landscape=True, blocks=[
   ("table", ["Meeting", "When", "Who", "Length", "Inputs", "Output"], [
@@ -500,7 +500,7 @@ DOCS.append(dict(id="op-rhythm", cat="Leadership & commercial", type="Playbook",
     ["Lost time injuries and near misses", "OTIF %", "Pick accuracy %", "Units per labour hour", "Cost per case", "Overtime and agency hours", "Stock accuracy %", "Waste and write-offs", "Absence %", "Debtor days (with finance)"]]),
   ("note", "Manage by exception: discuss only what is amber or red, and every red has an owner and a date.")]))
 
-DOCS.append(dict(id="cash-visibility", cat="Leadership & commercial", type="Playbook", title="Cash and working capital: operations checklist",
+DOCS.append(dict(id="cash-visibility", cat="Commercial operations", type="Playbook", title="Cash and working capital: operations checklist",
   summary="What operations controls that affects cash: stock, waste, invoicing speed, credit notes and supplier terms.",
   blocks=[
   ("table", ["Lever", "Operations action", "Measure"], [
@@ -512,7 +512,7 @@ DOCS.append(dict(id="cash-visibility", cat="Leadership & commercial", type="Play
     ["Capacity", "Overtime and agency against the labour plan", "Labour cost per unit"]]),
   ("p", "Work with finance on a 13-week cash forecast and review the operations lines weekly.")]))
 
-DOCS.append(dict(id="npd-gate", cat="Leadership & commercial", type="Template", title="New product (NPD) stage-gate tracker",
+DOCS.append(dict(id="npd-gate", cat="Leadership", type="Template", title="New product (NPD) stage-gate tracker",
   summary="Track new lines from idea to launch with clear gates for supply, cost, quality and sales readiness.",
   landscape=True, blocks=[
   ("table", ["Gate", "Question", "Evidence needed"], [

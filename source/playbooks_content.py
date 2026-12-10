@@ -3,7 +3,7 @@
 B = []
 
 # 1 ---------------- RUNNING A PRODUCTION SITE
-B.append(dict(id="pb-site", cat="Leadership & commercial", type="Playbook",
+B.append(dict(id="pb-site", cat="Leadership", type="Playbook",
   title="Running a production site: priorities, KPIs and routines",
   summary="Two non-negotiables first, then engineering, productivity, service, cost and people. Includes KPI definitions and formulas, a tiered meeting rhythm, gemba walks and lean principles applied on the floor.",
   blocks=[
@@ -76,7 +76,7 @@ B.append(dict(id="pb-site", cat="Leadership & commercial", type="Playbook",
   ]))
 
 # 2 ---------------- WORKING WITH SALES TO GROW ACCOUNTS
-B.append(dict(id="pb-sales", cat="Leadership & commercial", type="Playbook",
+B.append(dict(id="pb-sales", cat="Commercial", type="Playbook",
   title="Working with sales to grow existing accounts",
   summary="How operations and sales grow existing customers profitably: four upsell plays, a six-step rep process, conversation structure and objection handling, an account plan template and the measures to track.",
   blocks=[

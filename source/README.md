@@ -8,6 +8,7 @@ The Word templates and `docs.json` are generated from the Python content files i
 | `ra2_content.py` | The second set of risk assessments |
 | `policies_content.py`, `policies2_content.py` | Policy templates and the `pol()` helper |
 | `packs_content.py` | Transport, food safety and HR packs |
+| `commercial_content.py` | Commercial, procurement and commercial operations templates |
 | `playbooks_content.py` | Playbooks |
 | `tt_content.py` | 52 toolbox talks |
 | `extra_docs.json` | The three presentations (the files themselves are in `docs/`) |
