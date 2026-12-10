@@ -1303,5 +1303,221 @@
   "upd": "",
   "url": "https://www.asa.org.uk/",
   "note": "The UK advertising codes, rulings and advice on making claims in ads and marketing."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Rates and thresholds for employers 2026 to 2027",
+  "src": "HMRC",
+  "type": "Web guidance",
+  "upd": "2026",
+  "url": "https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027",
+  "note": "Tax, National Insurance, statutory pay, student loan and pension figures for running payroll this tax year."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Invoices: what they must include",
+  "src": "GOV.UK",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include",
+  "note": "The details every invoice needs, plus the extra details on a VAT invoice and for limited companies."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "VAT Notice 700/22: Making Tax Digital for VAT",
+  "src": "HMRC",
+  "type": "Guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/government/publications/vat-notice-70022-making-tax-digital-for-vat",
+  "note": "The digital record-keeping and digital link rules every VAT-registered business must follow."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Find software for Making Tax Digital for VAT",
+  "src": "HMRC",
+  "type": "Tool",
+  "upd": "",
+  "url": "https://www.gov.uk/guidance/find-software-thats-compatible-with-making-tax-digital-for-vat",
+  "note": "Search for compatible VAT software, including bridging software for spreadsheets."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "When to register for VAT",
+  "src": "GOV.UK",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/vat-registration/when-to-register",
+  "note": "The £90,000 registration threshold, the rolling 12-month test and the 30-day deadline."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Making Tax Digital for Income Tax: who and when",
+  "src": "HMRC",
+  "type": "Web guidance",
+  "upd": "2026",
+  "url": "https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax",
+  "note": "Thresholds and start dates for sole traders and landlords: April 2026, 2027 and 2028."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "E-invoicing implementation roadmap",
+  "src": "HMRC and DBT",
+  "type": "Guidance",
+  "upd": "2026",
+  "url": "https://www.gov.uk/government/publications/e-invoicing-implementation-roadmap",
+  "note": "How and when mandatory e-invoicing for VAT invoices will work from 1 April 2029."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Accounts and tax returns for private limited companies",
+  "src": "GOV.UK",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/prepare-file-annual-accounts-for-limited-company",
+  "note": "Deadlines for filing accounts with Companies House and paying and filing Corporation Tax."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Late filing penalties from Companies House",
+  "src": "Companies House",
+  "type": "Guidance",
+  "upd": "2026",
+  "url": "https://www.gov.uk/government/publications/late-filing-penalties",
+  "note": "How accounts penalties are worked out, from £150 to £1,500 for a private company, and how to appeal."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Corporation Tax penalty determinations (CT211)",
+  "src": "HMRC",
+  "type": "Guidance",
+  "upd": "2026",
+  "url": "https://www.gov.uk/government/publications/corporation-tax-penalty-determinations-ct211-notes/corporation-tax-penalty-determinations-ct211-notes",
+  "note": "The higher late filing penalties for Company Tax Returns due from 1 April 2026."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Company and accounting records",
+  "src": "GOV.UK",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/running-a-limited-company/company-and-accounting-records",
+  "note": "What records a limited company must keep and for how long."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Prepare for mandatory payrolling of benefits in kind",
+  "src": "HMRC",
+  "type": "Web guidance",
+  "upd": "2026",
+  "url": "https://www.gov.uk/guidance/prepare-for-mandatory-payrolling-of-benefits-in-kind",
+  "note": "Cars, vans, fuel and medical benefits move into payroll from April 2027; most others from April 2028."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Companies House reform: transition plan",
+  "src": "Companies House",
+  "type": "Guidance",
+  "upd": "2026",
+  "url": "https://www.gov.uk/government/publications/economic-crime-and-corporate-transparency-act-outline-transition-plan-for-companies-house",
+  "note": "Dates for identity verification, software-only accounts filing and other changes."
+ },
+ {
+  "cat": "Finance and tax",
+  "title": "Pay employers’ PAYE",
+  "src": "GOV.UK",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/pay-paye-tax",
+  "note": "How and when to pay PAYE, National Insurance and Apprenticeship Levy to HMRC."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "Lift-truck training",
+  "src": "HSE",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.hse.gov.uk/workplacetransport/lift-trucks/lift-truck-training.htm",
+  "note": "What lift truck operator training should cover, who can provide it and how long it takes."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "Health and safety training: a brief guide (INDG345)",
+  "src": "HSE",
+  "type": "Leaflet",
+  "upd": "",
+  "url": "https://www.hse.gov.uk/pubns/indg345.htm",
+  "note": "What the law expects on training and how to plan and check it."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "First aid at work",
+  "src": "HSE",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.hse.gov.uk/firstaid/",
+  "note": "How to work out your first aid needs and what training first aiders need."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "Driver CPC training for qualified drivers",
+  "src": "GOV.UK",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/driver-cpc-training",
+  "note": "How much periodic training drivers need and the difference between National and International Driver CPC."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "Check your Driver CPC periodic training hours",
+  "src": "DVSA",
+  "type": "Tool",
+  "upd": "",
+  "url": "https://www.gov.uk/check-your-driver-cpc-periodic-training-hours",
+  "note": "Check hours completed, courses attended and when the next card is due."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "Driver CPC changes: National and International",
+  "src": "DVSA",
+  "type": "Guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/government/publications/driver-cpc-changes-in-2024-and-2025",
+  "note": "How National Driver CPC, e-learning limits and the return-to-driving course work."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "Growth and Skills Levy",
+  "src": "DfE",
+  "type": "Web guidance",
+  "upd": "2026",
+  "url": "https://find-employer-schemes.education.gov.uk/interim/growth-and-skills-levy",
+  "note": "What the levy now pays for: apprenticeships, foundation apprenticeships and apprenticeship units."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "Apprenticeship units",
+  "src": "DfE",
+  "type": "Web guidance",
+  "upd": "2026",
+  "url": "https://help.apprenticeships.education.gov.uk/hc/en-gb/articles/34004037860882-Apprenticeship-units",
+  "note": "Short, funded courses for existing staff, available since April 2026."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "Changes to apprenticeship levy funding",
+  "src": "DfE",
+  "type": "Web guidance",
+  "upd": "2026",
+  "url": "https://help.apprenticeships.education.gov.uk/hc/en-gb/articles/34063637152658-Changes-to-apprenticeship-levy-funding",
+  "note": "How levy balances and co-investment work from 1 August 2026."
+ },
+ {
+  "cat": "Training and skills",
+  "title": "Pay Apprenticeship Levy",
+  "src": "HMRC",
+  "type": "Web guidance",
+  "upd": "",
+  "url": "https://www.gov.uk/guidance/pay-apprenticeship-levy",
+  "note": "Who pays the levy, the £15,000 allowance and how to report it."
  }
 ]

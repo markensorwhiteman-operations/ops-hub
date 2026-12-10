@@ -700,5 +700,137 @@
   "name": "British Safety Industry Federation (BSIF)",
   "url": "https://www.bsif.co.uk",
   "note": "Trade body for safety equipment; use its Registered Safety Supplier scheme when buying PPE."
+ },
+ {
+  "cat": "Accounting and payroll software",
+  "name": "Xero",
+  "url": "https://www.xero.com/uk/",
+  "note": "Cloud accounting, invoicing, Making Tax Digital for VAT and payroll for small businesses."
+ },
+ {
+  "cat": "Accounting and payroll software",
+  "name": "Sage",
+  "url": "https://www.sage.com/en-gb/",
+  "note": "Accounting, payroll and HR software from small businesses to mid-size companies."
+ },
+ {
+  "cat": "Accounting and payroll software",
+  "name": "QuickBooks",
+  "url": "https://quickbooks.intuit.com/uk/",
+  "note": "Cloud bookkeeping, invoicing and Making Tax Digital returns."
+ },
+ {
+  "cat": "Accounting and payroll software",
+  "name": "FreeAgent",
+  "url": "https://www.freeagent.com/",
+  "note": "Accounting for small businesses; free with some UK business bank accounts."
+ },
+ {
+  "cat": "Accounting and payroll software",
+  "name": "BrightPay",
+  "url": "https://www.brightpay.co.uk/",
+  "note": "Payroll software with auto-enrolment pensions and an employee app."
+ },
+ {
+  "cat": "Accounting and payroll software",
+  "name": "IRIS",
+  "url": "https://www.iris.co.uk/",
+  "note": "Payroll, HR and accounting software, plus a managed payroll service."
+ },
+ {
+  "cat": "Finance tools",
+  "name": "Dext",
+  "url": "https://dext.com/uk",
+  "note": "Captures receipts and supplier bills and sends the data into your accounting software."
+ },
+ {
+  "cat": "Finance tools",
+  "name": "Float",
+  "url": "https://floatapp.com/",
+  "note": "Cash flow forecasting linked to Xero, QuickBooks and FreeAgent."
+ },
+ {
+  "cat": "Finance tools",
+  "name": "Fathom",
+  "url": "https://www.fathomhq.com/",
+  "note": "Management reports, KPIs and forecasts built from your accounting data."
+ },
+ {
+  "cat": "Finance tools",
+  "name": "Creditsafe",
+  "url": "https://www.creditsafe.com/gb/en.html",
+  "note": "Business credit reports, limits and monitoring before you give credit."
+ },
+ {
+  "cat": "Finance tools",
+  "name": "Chaser",
+  "url": "https://www.chaserhq.com/",
+  "note": "Automated invoice reminders and credit control workflows."
+ },
+ {
+  "cat": "Finance tools",
+  "name": "GoCardless",
+  "url": "https://gocardless.com/en-gb/",
+  "note": "Collect recurring invoices by Direct Debit."
+ },
+ {
+  "cat": "AI tools: finance",
+  "name": "JAX in Xero",
+  "url": "https://www.xero.com/uk/ai-in-accounting/",
+  "note": "Xero’s AI assistant: reads bills and receipts, helps reconcile, and answers questions about your numbers in plain English."
+ },
+ {
+  "cat": "AI tools: finance",
+  "name": "Microsoft Copilot in Excel",
+  "url": "https://www.microsoft.com/en-gb/microsoft-365/excel",
+  "note": "Builds formulas, tables and charts from plain-English requests; useful for budgets and variance analysis."
+ },
+ {
+  "cat": "Training providers and e-learning",
+  "name": "Highfield Qualifications",
+  "url": "https://www.highfieldqualifications.com/",
+  "note": "Awarding body for food safety, health and safety, first aid and warehousing qualifications."
+ },
+ {
+  "cat": "Training providers and e-learning",
+  "name": "iHasco",
+  "url": "https://www.ihasco.co.uk/",
+  "note": "Online health and safety and HR compliance courses with training records."
+ },
+ {
+  "cat": "Training providers and e-learning",
+  "name": "IOSH",
+  "url": "https://iosh.com/",
+  "note": "Managing Safely and Working Safely courses through approved training providers."
+ },
+ {
+  "cat": "Training providers and e-learning",
+  "name": "NEBOSH",
+  "url": "https://www.nebosh.org.uk/",
+  "note": "Health and safety qualifications for managers and safety advisers."
+ },
+ {
+  "cat": "Training providers and e-learning",
+  "name": "St John Ambulance",
+  "url": "https://www.sja.org.uk/",
+  "note": "Workplace first aid and mental health first aid courses."
+ },
+ {
+  "cat": "AI tools: training",
+  "name": "Synthesia",
+  "url": "https://www.synthesia.io/",
+  "note": "Turns a written script into a training video with an AI presenter, in many languages."
+ },
+ {
+  "cat": "AI tools: training",
+  "name": "Articulate 360",
+  "url": "https://www.articulate.com/",
+  "note": "E-learning authoring with an AI assistant to draft courses, quizzes and images."
+ },
+ {
+  "cat": "AI tools: training",
+  "name": "360Learning",
+  "url": "https://360learning.com/",
+  "note": "Learning platform with AI-assisted course writing from your own documents."
  }
 ]

@@ -9,8 +9,13 @@ from tt_content import T as _TT
 from packs_content import K as _PK
 from commercial_content import C as _CM
 from salesmkt_content import S as _SM
-NEW = set(d['id'] for d in _R2 + _TT + _PK + _CM + _SM)
-DOCS = DOCS + _R2 + _POL + _Q2 + _PK + _CM + _SM + _PB + _TT
+from finance_content import F as _FN
+from training_content import TR as _TRN
+NEW = set(d['id'] for d in _R2 + _TT + _PK + _CM + _SM + _FN + _TRN)
+DOCS = DOCS + _R2 + _POL + _Q2 + _PK + _CM + _SM + _FN + _TRN + _PB + _TT
+CATMAP = {'skills-matrix': 'Training', 'induction': 'Training', 'cash-visibility': 'Finance'}
+for _d in DOCS:
+    if _d['id'] in CATMAP: _d['cat'] = CATMAP[_d['id']]
 from docx import Document
 from docx.shared import Pt, RGBColor, Cm
 from docx.enum.section import WD_ORIENT
