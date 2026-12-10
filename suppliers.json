@@ -542,5 +542,163 @@
   "name": "Spellbook",
   "url": "https://www.spellbook.com",
   "note": "AI contract drafting and review inside Microsoft Word."
+ },
+ {
+  "cat": "PPE and workwear",
+  "name": "Arco",
+  "url": "https://www.arco.co.uk",
+  "note": "UK safety specialist: PPE, workwear, safety footwear, gloves, hygiene products, training and site services. Hull based."
+ },
+ {
+  "cat": "PPE and workwear",
+  "name": "Bunzl Greenham",
+  "url": "https://www.greenham.com",
+  "note": "PPE, workwear, site and cleaning supplies through UK service centres; part of Bunzl."
+ },
+ {
+  "cat": "PPE and workwear",
+  "name": "RS Components",
+  "url": "https://uk.rs-online.com",
+  "note": "Tools, maintenance supplies, PPE and workwear with next-day delivery."
+ },
+ {
+  "cat": "PPE and workwear",
+  "name": "Portwest",
+  "url": "https://www.portwest.com",
+  "note": "Workwear, hi-vis and PPE manufacturer; buy through its distributors."
+ },
+ {
+  "cat": "Warehouse and workplace equipment",
+  "name": "Slingsby",
+  "url": "https://www.slingsby.com",
+  "note": "Workplace and warehouse equipment: trolleys, steps, storage, signage, safety and handling."
+ },
+ {
+  "cat": "Warehouse and workplace equipment",
+  "name": "Manutan UK",
+  "url": "https://www.manutan.co.uk",
+  "note": "Industrial and workplace equipment: storage, handling, safety and maintenance."
+ },
+ {
+  "cat": "Cleaning and hygiene",
+  "name": "Ecolab",
+  "url": "https://www.ecolab.com",
+  "note": "Cleaning, sanitising and food safety programmes for food and drink sites and foodservice."
+ },
+ {
+  "cat": "Cleaning and hygiene",
+  "name": "Diversey",
+  "url": "https://diversey.com",
+  "note": "Cleaning and hygiene chemicals, dosing systems and machines; part of Solenis."
+ },
+ {
+  "cat": "Cleaning and hygiene",
+  "name": "Christeyns Food Hygiene",
+  "url": "https://www.christeyns.com/uk-en/",
+  "note": "Detergents, disinfectants and hygiene equipment for food, dairy and drink sites. Warrington based."
+ },
+ {
+  "cat": "Cleaning and hygiene",
+  "name": "Kersia UK (formerly Holchem)",
+  "url": "https://www.kersia-group.com",
+  "note": "Hygiene chemicals and food safety services for the food and drink industry."
+ },
+ {
+  "cat": "Cleaning and hygiene",
+  "name": "Evans Vanodine",
+  "url": "https://www.evansvanodine.co.uk",
+  "note": "UK manufacturer of cleaning and disinfection chemicals."
+ },
+ {
+  "cat": "Cleaning and hygiene",
+  "name": "Bunzl Cleaning & Safety Supplies",
+  "url": "https://www.bunzlcss.co.uk",
+  "note": "Cleaning chemicals, hygiene paper, janitorial supplies and PPE."
+ },
+ {
+  "cat": "Cleaning and hygiene",
+  "name": "Jangro",
+  "url": "https://www.jangro.net",
+  "note": "Network of independent janitorial and cleaning supply distributors across the UK."
+ },
+ {
+  "cat": "Cleaning and hygiene",
+  "name": "Kärcher UK",
+  "url": "https://www.kaercher.com/uk/",
+  "note": "Floor scrubbers, sweepers and pressure washers; sales, hire and service."
+ },
+ {
+  "cat": "Cleaning and hygiene",
+  "name": "Nilfisk",
+  "url": "https://www.nilfisk.com",
+  "note": "Floor cleaning machines, industrial vacuums and pressure washers."
+ },
+ {
+  "cat": "Food wholesalers",
+  "name": "DDC Foods",
+  "url": "https://www.ddcfoods.co.uk",
+  "note": "Frozen and ambient food and drink wholesaler, including snacks and soft drinks from challenger brands. Hemel Hempstead.",
+  "rec": true
+ },
+ {
+  "cat": "Food wholesalers",
+  "name": "CLF Distribution",
+  "url": "https://www.clfdistribution.com",
+  "note": "Wholesaler of organic and health food, supplements, personal care, household, chilled and frozen products to independent retailers. Southampton.",
+  "rec": true
+ },
+ {
+  "cat": "Food wholesalers",
+  "name": "Suma Wholesale",
+  "url": "https://www.suma.coop",
+  "note": "Worker co-operative wholesaler of vegetarian, organic and fair trade wholefoods."
+ },
+ {
+  "cat": "Food wholesalers",
+  "name": "Brakes",
+  "url": "https://www.brake.co.uk",
+  "note": "National delivered foodservice wholesaler: fresh, chilled, frozen and ambient; part of Sysco."
+ },
+ {
+  "cat": "Food wholesalers",
+  "name": "Bidfood",
+  "url": "https://www.bidfood.co.uk",
+  "note": "National delivered foodservice wholesaler with regional depots."
+ },
+ {
+  "cat": "Food wholesalers",
+  "name": "Booker",
+  "url": "https://www.booker.co.uk",
+  "note": "Cash and carry branches and delivered wholesale for caterers and independent retailers."
+ },
+ {
+  "cat": "Food wholesalers",
+  "name": "JJ Foodservice",
+  "url": "https://www.jjfoodservice.com",
+  "note": "Foodservice wholesale with delivery and branch collection."
+ },
+ {
+  "cat": "Food wholesalers",
+  "name": "Reynolds",
+  "url": "https://www.reynolds.co.uk",
+  "note": "Family-owned fresh produce and food distributor to caterers."
+ },
+ {
+  "cat": "Food wholesalers",
+  "name": "New Covent Garden Market",
+  "url": "https://www.newcoventgardenmarket.com",
+  "note": "London wholesale fruit, vegetable and flower market with many independent wholesalers."
+ },
+ {
+  "cat": "Industry bodies",
+  "name": "Soil Association",
+  "url": "https://www.soilassociation.org",
+  "note": "Organic certification, standards and the Food for Life organic foodservice supplier directory."
+ },
+ {
+  "cat": "Industry bodies",
+  "name": "British Safety Industry Federation (BSIF)",
+  "url": "https://www.bsif.co.uk",
+  "note": "Trade body for safety equipment; use its Registered Safety Supplier scheme when buying PPE."
  }
 ]
